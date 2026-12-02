@@ -2,17 +2,91 @@
   /* Above the scroll fades (z-index 10), below the floating nav and buttons (20). */
   position: relative;
   z-index: 11;
-  padding-top: var(--space-32);
-  border-top: 1px solid var(--border-default);
   background: var(--bg-page);
-  font: var(--type-small);
 }
 
-.inner {
+.main {
   display: flex;
+  align-items: flex-end;
   justify-content: space-between;
-  gap: var(--space-6);
+  gap: var(--space-32);
+  padding-top: var(--space-144);
   padding-bottom: var(--space-48);
+}
+
+.cta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  max-inline-size: calc(var(--space-120) * 3 + var(--space-40));
+}
+
+.heading {
+  font: var(--type-h2);
+  letter-spacing: var(--type-h2-tracking);
+  color: var(--text-primary);
+}
+
+.body {
+  font: var(--type-body);
+  color: var(--text-secondary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-12) var(--space-16);
+  padding-top: var(--space-8);
+}
+
+.availability {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font: var(--type-small);
+  color: var(--text-secondary);
+}
+
+.dot {
+  inline-size: var(--space-8);
+  block-size: var(--space-8);
+  border-radius: var(--radius-full);
+  background: var(--status-available);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-16);
+}
+
+.socials {
+  display: flex;
+  gap: var(--space-16);
+}
+
+.social {
+  display: block;
+  color: var(--text-secondary);
+  transition: color 150ms ease;
+}
+
+.social:hover {
+  color: var(--text-primary);
+}
+
+.copyright {
+  font: var(--type-small);
+  color: var(--text-tertiary);
+}
+
+.time {
+  padding-bottom: var(--space-40);
+  font: var(--type-small);
+  color: var(--text-tertiary);
+  text-align: center;
 }
 
 /* "Pattern/Band · Paper" (110:241): full width on bg/subtle at its 16:1 Figma ratio, never shorter than 64 px (crops from the centre). */
@@ -21,38 +95,22 @@
   background: var(--bg-subtle);
 }
 
-.copyright {
-  color: var(--text-tertiary);
-}
-
-.links {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-/* The " · " separators sit between items, like the Figma text. */
-.links li + li::before {
-  content: '·';
-  padding-inline: var(--space-4);
-  color: var(--text-tertiary);
-}
-
-.link {
-  color: var(--text-secondary);
-  transition: color 150ms ease;
-}
-
-.link:hover {
-  color: var(--text-primary);
-}
-
 @media (max-width: 767px) {
-  .footer {
-    padding-top: var(--space-24);
+  .main {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-40);
+    padding-top: var(--space-96);
+    padding-bottom: var(--space-32);
   }
 
-  .inner {
-    flex-direction: column;
+  .meta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .time {
     padding-bottom: var(--space-32);
   }
 }

@@ -39,6 +39,8 @@
   --project-orbit-light: #12180f;
   --project-kestrel: #c4612f;
   --project-kestrel-light: #e07a45;
+  --green-600: #16a34a;
+  --green-400: #4ade80;
 
   /* Theme · Light */
   --bg-page: var(--neutral-0);
@@ -64,6 +66,7 @@
   --accent-synqop: var(--project-synqop);
   --accent-orbitfi: var(--project-orbit-light);
   --accent-kestrel: var(--project-kestrel);
+  --status-available: var(--green-600);
 
   /* Layout · Desktop */
   --space-0: 0;
@@ -163,6 +166,7 @@
   --accent-synqop: var(--project-synqop-light);
   --accent-orbitfi: var(--project-orbit);
   --accent-kestrel: var(--project-kestrel-light);
+  --status-available: var(--green-400);
 }
 
 @media (max-width: 767px) {

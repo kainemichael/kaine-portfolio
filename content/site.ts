@@ -1,3 +1,5 @@
+import type { IconName } from '@/components/Icon/paths';
+
 /** Site-wide content: who, where, how to get in touch. */
 export const site = {
   name: 'Michael Kaine',
@@ -7,13 +9,16 @@ export const site = {
   description:
     'Michael Kaine designs careful products for startups and SaaS teams, and builds their sites in Framer.',
   email: 'kainemichael4@gmail.com',
-  location: 'Based in Malta',
-  /** Leave `href` empty to hide a link until it is ready. */
+  /** Shown as icons in the footer, in this order. Leave `href` empty to hide one. */
   socials: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/michael-kaine/' },
-    { label: 'X', href: 'https://x.com/kainemichaell' },
-    { label: 'Dribbble', href: 'https://dribbble.com/michaelkaine' },
-  ],
+    { label: 'X', href: 'https://x.com/kainemichaell', icon: 'x' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/michael-kaine/', icon: 'linkedin' },
+    { label: 'Dribbble', href: 'https://dribbble.com/michaelkaine', icon: 'dribbble' },
+    { label: 'Instagram', href: 'https://www.instagram.com/kaine.michaell/', icon: 'instagram' },
+    { label: 'Contra', href: 'https://contra.com/kainemichaell', icon: 'contra' },
+  ] satisfies { label: string; href: string; icon: IconName }[],
+  /** The footer clock shows the time here. */
+  timeZone: { id: 'Europe/Malta', label: 'Malta' },
 };
 
 export const hero = {
@@ -88,9 +93,13 @@ export const about = {
   services: ['Product design', 'UI design', 'Design systems', 'Framer development'],
 };
 
+/** The call to action at the top of the footer, on every page. */
 export const contact = {
-  label: 'Get in touch',
   heading: 'Have something that needs designing? Let’s talk.',
+  body: 'Whether it’s a new product or one that needs a second look, I’d like to hear about it.',
+  action: 'Email me',
+  /** Shown with a green dot beside the button. Set to an empty string to hide it. */
+  availability: 'Available for new projects',
 };
 
 export const workPage = {

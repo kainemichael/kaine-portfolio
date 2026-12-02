@@ -102,6 +102,12 @@
         },
         "project/kestrel-light": {
           "Value": "#e07a45"
+        },
+        "green/600": {
+          "Value": "#16a34a"
+        },
+        "green/400": {
+          "Value": "#4ade80"
         }
       }
     },
@@ -199,6 +205,10 @@
         "accent/kestrel": {
           "Light": "{project/kestrel}",
           "Dark": "{project/kestrel-light}"
+        },
+        "status/available": {
+          "Light": "{green/600}",
+          "Dark": "{green/400}"
         }
       }
     },

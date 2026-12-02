@@ -36,12 +36,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <ScrollFade position="top" />
         <TopBar name={site.name} role={site.role} />
         <main id="main">{children}</main>
-        <Footer
-          name={site.name}
-          location={site.location}
-          email={site.email}
-          socials={site.socials}
-        />
+        <Footer />
         <ScrollFade position="bottom" />
         <FloatingNav />
         <GetInTouch email={site.email} />
