@@ -12,9 +12,11 @@
 }
 
 @media (max-width: 767px) {
+  /* Stretch overrides the desktop `align-items: start`, which would shrink cards to their content. */
   .gallery {
     display: flex;
     flex-direction: column;
+    align-items: stretch;
   }
 
   .column {
