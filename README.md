@@ -44,17 +44,17 @@ app/                     Routes: /, /work/, /work/explorations/, /work/[slug]/
 components/              One folder per Figma component, same names as in Figma
   Button/  Button.tsx · Button.module.css · index.ts
   Tag/  NavItem/  FloatingNav/  TopBar/  GetInTouch/  Icon/
-  WorkCard/  ProjectRow/  SideProjectCard/  SectionHeader/
+  WorkCard/  GalleryShot/  ShotThemeChip/  ProjectRow/  SideProjectCard/  SectionHeader/
   TextBlock/  ListItem/  Visual/  MetaItem/  NextProject/  Footer/  ScrollFade/
   BrandPattern/          Pattern/Band · Paper and Pattern/Field · Ink, drawn inline so they follow the theme
   ThemeToggle/
   ViewToggle/
 sections/                Page sections built from components
   landing/               Hero, Case studies, Explorations, Side projects, About, Contact
-  work/                  Work header with tabs, exploration card
+  work/                  Work header with tabs, Explorations shot gallery
   case-study/            Hero and the block renderer
 content/                 All copy, typed. Edit these, not the components
-  types.ts               CaseStudy, Block, Exploration, SideProject
+  types.ts               CaseStudy, Block, Shot, SideProject
   projects/              One file per case study, plus index.ts for order
   explorations.ts
   side-projects.ts
@@ -131,7 +131,7 @@ Images are exported from Figma at 2x and optimised at build time.
 
 1. In Figma, open the **Export · Website images** page. Each frame is named after its site path (`covers-rivo`, `rivo-01-hero`…) and set to PNG at 2x.
 2. Export them, one by one or all at once, into `assets/images/` (or any folder).
-3. Run `npm run images` (or `npm run images -- path/to/folder`). The first dash in each file name becomes a folder, so `rivo-01-hero.png` is served as `rivo/01-hero`. It writes AVIF, WebP and JPEG files at 640 px, half size and full size into `public/images/`, and updates `content/image-manifest.ts`.
+3. Run `npm run images` (or `npm run images -- path/to/folder`). The first dash in each file name becomes a folder, so `rivo-01-hero.png` is served as `rivo/01-hero`. It writes AVIF, WebP and JPEG files at 640 px, half size and full size into `public/images/`, and adds them to `content/image-manifest.ts` (images already there are kept, so a folder of new images is enough).
 
 `assets/images/` holds the large originals and isn't committed. Any image that isn't in the manifest yet renders as a neutral box of the right size, so the site always builds.
 

@@ -20,10 +20,7 @@
   display: none;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--layout-grid-gap);
+.gallery {
   padding-bottom: var(--layout-section-gap);
 }
 
@@ -33,7 +30,6 @@
     padding-bottom: var(--space-80);
   }
 
-  .grid,
   .cards {
     grid-template-columns: 1fr;
   }

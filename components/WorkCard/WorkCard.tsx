@@ -4,40 +4,22 @@ import { Picture } from '@/lib/Picture';
 import styles from './WorkCard.module.css';
 
 type WorkCardProps = {
-  type: 'case-study' | 'exploration';
-  /** "01" for case studies, "E01" for explorations. */
+  /** Case study number, e.g. "01". */
   number: string;
   title: string;
   /** Shown on the right of the footer. Always the industry. */
   kind: string;
-  image?: ImageRef;
-  /** Text shown in the media area while there is no image. */
-  placeholder?: string;
+  image: ImageRef;
   href?: string;
   /** Rendered image width, for the browser's image choice. */
   sizes: string;
 };
 
-export function WorkCard({
-  type,
-  number,
-  title,
-  kind,
-  image,
-  placeholder,
-  href,
-  sizes,
-}: WorkCardProps) {
+export function WorkCard({ number, title, kind, image, href, sizes }: WorkCardProps) {
   return (
-    <article className={`${styles.card} ${styles[type]}`}>
+    <article className={styles.card}>
       <div className={styles.media}>
-        {image ? (
-          <Picture image={image} sizes={sizes} className={styles.image} />
-        ) : (
-          <span className={styles.placeholder} aria-hidden="true">
-            {placeholder}
-          </span>
-        )}
+        <Picture image={image} sizes={sizes} className={styles.image} />
       </div>
       <div className={styles.footer}>
         <h3 className={styles.name}>

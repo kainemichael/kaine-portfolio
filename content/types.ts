@@ -66,12 +66,19 @@ export type CaseStudy = {
   blocks: Block[];
 };
 
-export type Exploration = {
-  name: string;
-  /** Short subject shown after the name, e.g. "Transaction clarity". */
-  topic?: string;
+/** One shot in the Explorations gallery. */
+export type Shot = {
+  /** Exploration name, e.g. "Crate". */
+  project: string;
   industry: string;
-  image?: ImageRef;
+  /** Screen name, e.g. "Home". Left out for device mockups, which show the project name only. */
+  title?: string;
+  /** Landscape 4:3 or portrait 4:5, as exported from Figma. */
+  shape: 'landscape' | 'portrait';
+  /** The light version, or the only version. */
+  image: ImageRef;
+  /** Dark version, when the design has both. Adds the light/dark chip to the shot. */
+  dark?: ImageRef;
 };
 
 export type SideProject = {

@@ -34,7 +34,7 @@ export const sections = {
   explorations: {
     title: 'Explorations',
     description: 'Smaller UI studies and concepts I design to try ideas out.',
-    link: 'View all explorations',
+    link: 'Load more',
   },
   sideProjects: {
     title: 'Side projects',

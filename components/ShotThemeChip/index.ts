@@ -1,0 +1,1 @@
+export { ShotThemeChip } from './ShotThemeChip';

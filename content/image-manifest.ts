@@ -46,6 +46,258 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       1600
     ]
   },
+  "explorations/crate-home-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/crate-home-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/crate-mobile-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/crate-mobile-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/crate-order-board-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/crate-order-board-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/crate-search-dark": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/crate-search-light": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/mockup-crate-hands": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/mockup-onda-hand": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/mockup-pip-rewards": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/mockup-tend-care-thread": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/mockup-tend-rocks": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/onda-dispute": {
+    "width": 1596,
+    "height": 1182,
+    "widths": [
+      640,
+      798,
+      1596
+    ]
+  },
+  "explorations/onda-home": {
+    "width": 1596,
+    "height": 1182,
+    "widths": [
+      640,
+      798,
+      1596
+    ]
+  },
+  "explorations/onda-mobile": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-deposit-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-deposit-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-mobile-leaderboard-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-mobile-leaderboard-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-rewards-mobile-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-rewards-mobile-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-xp-leaderboard-dark": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/pip-xp-leaderboard-light": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/tend-care-thread": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/tend-doctor": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      1600
+    ]
+  },
+  "explorations/tend-pick-a-time": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
+  "explorations/tend-visit-controls": {
+    "width": 1200,
+    "height": 1500,
+    "widths": [
+      600,
+      640,
+      1200
+    ]
+  },
   "kestrel/01-hero": {
     "width": 2560,
     "height": 1600,

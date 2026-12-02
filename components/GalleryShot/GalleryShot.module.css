@@ -1,0 +1,77 @@
+.shot {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-2xl);
+  background: var(--bg-subtle);
+}
+
+.media {
+  position: relative;
+  overflow: hidden;
+  background: var(--border-default);
+}
+
+.landscape .media {
+  aspect-ratio: 4 / 3;
+}
+
+.portrait .media {
+  aspect-ratio: 4 / 5;
+}
+
+.image,
+.media [data-placeholder] {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Light and dark versions: the dark one fades in over the light one. */
+.modes,
+.layer {
+  position: absolute;
+  inset: 0;
+}
+
+.darkLayer {
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+:global([data-theme='dark']) .modes:not([data-mode]) .darkLayer,
+.modes[data-mode='dark'] .darkLayer {
+  opacity: 1;
+}
+
+.chip {
+  position: absolute;
+  top: var(--space-12);
+  right: var(--space-12);
+}
+
+.caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-12);
+  padding: var(--space-16) var(--space-20) var(--space-20);
+}
+
+.name {
+  font: var(--type-label);
+  color: var(--text-primary);
+}
+
+.industry {
+  font: var(--type-mono);
+  color: var(--text-tertiary);
+}
+
+@media (max-width: 767px) {
+  .shot {
+    border-radius: var(--radius-xl);
+  }
+}

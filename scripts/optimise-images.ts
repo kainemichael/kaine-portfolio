@@ -6,12 +6,15 @@
  * Output: public/images/**          AVIF, WebP and JPEG at several widths
  *         content/image-manifest.ts list of available images and their sizes
  *
+ * Runs add to the manifest rather than replace it, so a folder holding only new
+ * images is fine. Entries whose files are gone from public/images are dropped.
  * Images that are missing from the manifest render as a neutral placeholder,
  * so the site builds before any images exist.
  */
-import { mkdirSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import sharp from 'sharp';
+import { imageManifest as existing } from '../content/image-manifest';
 
 const root = resolve(import.meta.dirname, '..');
 const inputDir = resolve(process.argv[2] ?? join(root, 'assets/images'));
@@ -39,7 +42,14 @@ try {
   console.log('No assets/images folder yet. Export the images from Figma first (see README).');
 }
 
-const manifest: Record<string, { width: number; height: number; widths: number[] }> = {};
+type Entry = { width: number; height: number; widths: number[] };
+
+/** Earlier images whose files are still on disk. */
+const manifest: Record<string, Entry> = Object.fromEntries(
+  Object.entries(existing as Record<string, Entry>).filter(([key, entry]) =>
+    existsSync(join(outputDir, `${key}-${entry.width}.jpg`)),
+  ),
+);
 
 for (const file of files) {
   // Flat Figma names map to site paths: "rivo-01-hero@2x.png" and "rivo/01-hero.png" both become "rivo/01-hero".

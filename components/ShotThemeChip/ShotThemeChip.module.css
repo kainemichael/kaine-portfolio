@@ -1,0 +1,30 @@
+/* Fixed light surface (not themed): it sits on the shot, which can be light or dark either way. */
+.chip {
+  display: inline-flex;
+  padding: var(--space-2);
+  border-radius: var(--radius-full);
+  background: color-mix(in srgb, var(--neutral-0) 72%, transparent);
+  backdrop-filter: blur(var(--space-12));
+  -webkit-backdrop-filter: blur(var(--space-12));
+}
+
+.option {
+  display: grid;
+  place-items: center;
+  inline-size: var(--space-24);
+  block-size: var(--space-24);
+  border-radius: var(--radius-full);
+  color: var(--neutral-600);
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.option:hover {
+  color: var(--neutral-950);
+}
+
+.option[aria-pressed='true'] {
+  background: var(--neutral-950);
+  color: var(--neutral-0);
+}

@@ -36,7 +36,6 @@ export default function WorkPage() {
         {caseStudies.map((project) => (
           <li key={project.slug}>
             <WorkCard
-              type="case-study"
               number={caseStudyNumber(project)}
               title={project.title}
               kind={project.industry}

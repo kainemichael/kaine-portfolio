@@ -20,7 +20,6 @@ export function CaseStudies() {
         {featuredCaseStudies.map((project) => (
           <li key={project.slug}>
             <WorkCard
-              type="case-study"
               number={caseStudyNumber(project)}
               title={project.title}
               kind={project.industry}

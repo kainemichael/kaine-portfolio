@@ -8,7 +8,7 @@
  */
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
-import { explorations } from '../content/explorations';
+import { shots } from '../content/explorations';
 import { caseStudies } from '../content/projects';
 
 const root = resolve(import.meta.dirname, '..');
@@ -42,9 +42,12 @@ for (const project of caseStudies) {
   }
 }
 
-for (const exploration of explorations) {
-  if (!exploration.industry.trim())
-    problems.push(`Exploration ${exploration.name}: missing industry`);
+for (const shot of shots) {
+  const name = `Exploration shot ${shot.image.src}`;
+  if (!shot.industry.trim()) problems.push(`${name}: missing industry`);
+  for (const image of [shot.image, shot.dark]) {
+    if (image && !image.alt.trim()) problems.push(`${name}: ${image.src} has no alt text`);
+  }
 }
 
 const synqop = caseStudies.find((p) => p.slug === 'synqop');

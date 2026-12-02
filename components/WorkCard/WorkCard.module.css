@@ -12,15 +12,8 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: var(--border-default);
-}
-
-.case-study .media {
   aspect-ratio: 4 / 3;
-}
-
-.exploration .media {
-  aspect-ratio: 413 / 360;
+  background: var(--border-default);
 }
 
 .image,
@@ -33,14 +26,6 @@
 
 .card:hover .image {
   transform: scale(1.02);
-}
-
-.placeholder {
-  padding-inline: var(--space-20);
-  font: var(--type-h2);
-  letter-spacing: var(--type-h2-tracking);
-  color: var(--text-primary);
-  text-align: center;
 }
 
 .footer {
@@ -86,9 +71,5 @@
 @media (max-width: 767px) {
   .card {
     border-radius: var(--radius-xl);
-  }
-
-  .exploration .media {
-    aspect-ratio: 350 / 356;
   }
 }
