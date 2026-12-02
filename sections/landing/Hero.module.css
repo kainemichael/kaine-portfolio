@@ -8,25 +8,16 @@
   padding-bottom: var(--space-120);
 }
 
-.kicker {
-  font: var(--type-label);
-  color: var(--text-tertiary);
-}
-
-.kickerShort {
-  display: none;
-}
-
-.heading {
+.statement {
   max-width: var(--measure-display);
-  font: var(--type-display);
-  letter-spacing: var(--type-display-tracking);
+  font: var(--type-h2);
+  letter-spacing: var(--type-h2-tracking);
   color: var(--text-primary);
 }
 
-.intro {
+.background {
   max-width: var(--measure-body);
-  font: var(--type-body-l);
+  font: var(--type-body);
   color: var(--text-secondary);
 }
 
@@ -42,14 +33,6 @@
     gap: var(--space-16);
     padding-top: var(--space-144);
     padding-bottom: var(--space-64);
-  }
-
-  .kickerFull {
-    display: none;
-  }
-
-  .kickerShort {
-    display: inline;
   }
 
   .actions {

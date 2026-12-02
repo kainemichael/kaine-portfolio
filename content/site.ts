@@ -17,12 +17,13 @@ export const site = {
 };
 
 export const hero = {
-  kicker: 'Product designer and Framer developer, based in Malta',
-  kickerShort: 'Product designer and Framer developer',
-  heading:
-    'I design careful products for startups and SaaS teams, and build their sites in Framer.',
-  intro:
-    'I’m Michael. I take products from the first flow to a finished interface, with a design system underneath it and a live site when it helps.',
+  statement:
+    'Michael Kaine designs products people can find their way through, builds the sites that bring people to them and also experiments and builds with AI. As a Product Designer and Framer developer, I take products from the first flow to a finished interface, with a design system underneath and a live site when it helps.',
+  /** Smaller grey paragraph under the statement. Hidden for now (Dec 2026); set visible to true to show it. */
+  background: {
+    visible: false,
+    text: 'Since June 2026 I’ve led design at Synqop, a programme-operations software product, as its Product Designer. Before that I designed web experiences at Ennoble Technologies & Robotics. I’m based in Malta and work with startups, SaaS teams and agencies.',
+  },
 };
 
 export const sections = {
