@@ -4,8 +4,8 @@ import type { IconName } from '@/components/Icon/paths';
 export const site = {
   name: 'Michael Kaine',
   role: 'Product designer, Malta',
-  /** Set NEXT_PUBLIC_SITE_URL when deploying, so share previews use absolute URLs. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
+  /** The live address, used for the sitemap and share previews. NEXT_PUBLIC_SITE_URL overrides it (e.g. for a preview domain). */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://kainee.pro',
   description:
     'Michael Kaine designs careful products for startups and SaaS teams, and builds their sites in Framer.',
   email: 'kainemichael4@gmail.com',

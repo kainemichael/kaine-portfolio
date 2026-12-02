@@ -158,7 +158,7 @@ These components exist in Figma but nothing on the site uses them yet, so they a
 
 ## Deploying
 
-The `out/` folder is a complete static site. On Vercel, import the repo and leave the defaults: Next.js is detected and the static export is served as is. Set `NEXT_PUBLIC_SITE_URL` to the live URL so share previews and the sitemap use absolute links.
+The `out/` folder is a complete static site. On Vercel, import the repo and leave the defaults: Next.js is detected and the static export is served as is. The live address (https://kainee.pro) is set in `content/site.ts` and used for share previews and the sitemap; set `NEXT_PUBLIC_SITE_URL` only to override it.
 
 ## Credits and licence
 
