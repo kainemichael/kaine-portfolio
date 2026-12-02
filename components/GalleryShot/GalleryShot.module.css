@@ -45,8 +45,20 @@
   opacity: 1;
 }
 
+.open {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: zoom-in;
+}
+
+.open:focus-visible {
+  outline-offset: -4px;
+}
+
 .chip {
   position: absolute;
+  z-index: 2;
   top: var(--space-12);
   right: var(--space-12);
 }

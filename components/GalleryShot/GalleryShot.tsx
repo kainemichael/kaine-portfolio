@@ -9,10 +9,12 @@ type GalleryShotProps = {
   sizes: string;
   /** Load straight away. Use for the first shot on a page only. */
   priority?: boolean;
+  /** Position in the gallery; the shot opens in the preview at this index. */
+  index: number;
 };
 
 /** One shot in the Explorations gallery: the image, then the shot name and industry. */
-export function GalleryShot({ shot, sizes, priority = false }: GalleryShotProps) {
+export function GalleryShot({ shot, sizes, priority = false, index }: GalleryShotProps) {
   const { project, title, industry, shape, image, dark } = shot;
   /** The chip names the project too, for context when it's read on its own. */
   const chipLabel = `${project} · ${title}`;
@@ -28,6 +30,13 @@ export function GalleryShot({ shot, sizes, priority = false }: GalleryShotProps)
         ) : (
           picture(image)
         )}
+        {/* Opens the full-size preview (handled by ShotPreview around the gallery). */}
+        <button
+          type="button"
+          className={styles.open}
+          data-preview={index}
+          aria-label={`View ${title} full size`}
+        />
       </div>
       <figcaption className={styles.caption}>
         <span className={styles.name}>{title}</span>

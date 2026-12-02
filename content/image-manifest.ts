@@ -51,7 +51,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -60,7 +64,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -69,7 +77,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -78,7 +90,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -87,7 +103,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -96,7 +116,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -105,7 +129,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -114,7 +141,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -123,7 +153,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -132,7 +165,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -141,7 +177,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -150,7 +189,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -159,7 +201,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -168,7 +214,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2364,
     "widths": [
       640,
+      960,
+      1280,
       1596,
+      1920,
+      2400,
       3192
     ]
   },
@@ -177,7 +227,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2364,
     "widths": [
       640,
+      960,
+      1280,
       1596,
+      1920,
+      2400,
       3192
     ]
   },
@@ -186,7 +240,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -195,7 +253,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -204,7 +266,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -213,7 +279,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -222,7 +292,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -231,7 +305,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -240,7 +318,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -249,7 +331,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -258,7 +344,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -267,7 +357,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -276,7 +370,11 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 2400,
     "widths": [
       640,
+      960,
+      1280,
       1600,
+      1920,
+      2400,
       3200
     ]
   },
@@ -285,7 +383,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },
@@ -294,7 +395,10 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "height": 3000,
     "widths": [
       640,
+      960,
       1200,
+      1280,
+      1920,
       2400
     ]
   },

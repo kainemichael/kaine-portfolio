@@ -1,5 +1,7 @@
 import { GalleryShot } from '@/components/GalleryShot';
-import type { Shot } from '@/content/types';
+import { ShotPreview, type PreviewItem } from '@/components/ShotPreview';
+import type { ImageRef, Shot } from '@/content/types';
+import { sourcesFor } from '@/lib/Picture';
 import styles from './ShotGallery.module.css';
 
 /** Height of a shot relative to its width: image, plus a share for the caption and gap. */
@@ -21,6 +23,21 @@ function toColumns(shots: Shot[]) {
   return columns;
 }
 
+const previewImage = (image: ImageRef | undefined) => {
+  const sources = image && sourcesFor(image);
+  return sources ? { ...sources, alt: image.alt } : null;
+};
+
+/** What the preview needs, worked out here so the image list stays out of the client bundle. */
+const toPreviewItems = (shots: Shot[]): PreviewItem[] =>
+  shots.map(({ project, title, industry, image, dark }) => ({
+    project,
+    title,
+    industry,
+    light: previewImage(image),
+    dark: previewImage(dark),
+  }));
+
 type ShotGalleryProps = {
   shots: Shot[];
   label: string;
@@ -36,20 +53,23 @@ export function ShotGallery({
   className = '',
 }: ShotGalleryProps) {
   return (
-    <div className={`${styles.gallery} ${className}`} role="group" aria-label={label}>
-      {toColumns(shots).map((column, columnIndex) => (
-        <ul key={columnIndex} className={styles.column}>
-          {column.map(({ shot, index }) => (
-            <li key={shot.image.src} style={{ order: index }}>
-              <GalleryShot
-                shot={shot}
-                sizes="(max-width: 767px) 100vw, 630px"
-                priority={priorityFirst && index === 0}
-              />
-            </li>
-          ))}
-        </ul>
-      ))}
-    </div>
+    <ShotPreview items={toPreviewItems(shots)}>
+      <div className={`${styles.gallery} ${className}`} role="group" aria-label={label}>
+        {toColumns(shots).map((column, columnIndex) => (
+          <ul key={columnIndex} className={styles.column}>
+            {column.map(({ shot, index }) => (
+              <li key={shot.image.src} style={{ order: index }}>
+                <GalleryShot
+                  shot={shot}
+                  sizes="(max-width: 767px) 100vw, 630px"
+                  priority={priorityFirst && index === 0}
+                  index={index}
+                />
+              </li>
+            ))}
+          </ul>
+        ))}
+      </div>
+    </ShotPreview>
   );
 }

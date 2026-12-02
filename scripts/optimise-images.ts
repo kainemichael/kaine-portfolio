@@ -30,8 +30,11 @@ const findPngs = (dir: string): string[] =>
     return name.toLowerCase().endsWith('.png') ? [path] : [];
   });
 
+/** Steps between the smallest and full size, so each screen gets a close match instead of a big downscale. */
+const STEPS = [960, 1280, 1920, 2400];
+
 const widthsFor = (width: number) =>
-  [...new Set([MIN_WIDTH, Math.round(width / 2), width])]
+  [...new Set([MIN_WIDTH, ...STEPS, Math.round(width / 2), width])]
     .filter((w) => w <= width)
     .sort((a, b) => a - b);
 
@@ -66,12 +69,13 @@ for (const file of files) {
     const base = join(outputDir, `${key}-${w}`);
     const resized = image.clone().resize({ width: w });
     await Promise.all([
-      resized.clone().avif({ quality: 72 }).toFile(`${base}.avif`),
-      resized.clone().webp({ quality: 86 }).toFile(`${base}.webp`),
+      // Full-resolution colour (4:4:4): the default halves it, which smears thin coloured UI text.
+      resized.clone().avif({ quality: 80, chromaSubsampling: '4:4:4' }).toFile(`${base}.avif`),
+      resized.clone().webp({ quality: 90, smartSubsample: true }).toFile(`${base}.webp`),
       resized
         .clone()
         .flatten({ background: '#ffffff' })
-        .jpeg({ quality: 86, mozjpeg: true })
+        .jpeg({ quality: 90, mozjpeg: true, chromaSubsampling: '4:4:4' })
         .toFile(`${base}.jpg`),
     ]);
   }
