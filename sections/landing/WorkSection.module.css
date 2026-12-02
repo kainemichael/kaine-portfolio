@@ -19,6 +19,9 @@
 }
 
 .rows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-16);
   border-bottom: 1px solid var(--border-default);
 }
 
@@ -44,5 +47,11 @@
 
   .two {
     grid-template-columns: 1fr;
+  }
+
+  /* One column: the rows' top lines separate them, so no gap. */
+  .rows {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
 }

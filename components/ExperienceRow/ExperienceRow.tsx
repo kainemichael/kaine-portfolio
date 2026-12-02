@@ -7,7 +7,7 @@ type ExperienceRowProps = {
   period?: string;
 };
 
-/** One role in the Experience list: role and organisation, dates on the right. */
+/** One role in the Experience grid: role, organisation, then dates. */
 export function ExperienceRow({ role, organisation, period }: ExperienceRowProps) {
   return (
     <div className={styles.row}>

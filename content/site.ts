@@ -52,15 +52,25 @@ export const sections = {
  */
 export const experience = {
   title: 'Experience',
-  description: 'Where I’ve worked and studied.',
+  description: 'Where I’ve worked so far.',
   roles: [
     { role: 'Product Designer', organisation: 'Synqop', period: 'Jun 2026 to present' },
-    { role: 'Product designer and Framer developer', organisation: 'Freelance' },
+    { role: 'Framer Developer', organisation: 'Freelance' },
     {
-      role: 'Designer, web experiences (part-time)',
+      role: 'User Interface Designer',
       organisation: 'Ennoble Technologies & Robotics',
+      period: 'Jun 2025 to Aug 2026',
     },
-    { role: 'Student', organisation: 'Kwara State University, Malete', period: '2021 to 2024' },
+    {
+      role: 'User Interface and User Experience Designer',
+      organisation: 'BabsDesignBytes',
+      period: 'Jan 2025 to Mar 2025',
+    },
+    {
+      role: 'Design Team Lead',
+      organisation: 'Google Developer Student Clubs, Kwara State University',
+      period: 'Jul 2023 to Jul 2024',
+    },
   ] satisfies { role: string; organisation: string; period?: string }[],
   /** Placeholder PDF for now; replace public/resume.pdf with the real one. */
   resume: { href: '/resume.pdf' },
