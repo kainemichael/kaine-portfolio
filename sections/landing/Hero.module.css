@@ -8,6 +8,12 @@
   padding-bottom: var(--space-120);
 }
 
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-16) + var(--space-2));
+}
+
 .statement {
   max-width: var(--measure-display);
   font: var(--type-h2);

@@ -1,0 +1,1 @@
+export { Headshot } from './Headshot';

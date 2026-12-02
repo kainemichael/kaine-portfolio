@@ -17,6 +17,7 @@ export const site = {
 };
 
 export const hero = {
+  headshot: { src: 'about/headshot', alt: 'Portrait of Michael Kaine' },
   statement:
     'Michael Kaine designs products people can find their way through, builds the sites that bring people to them and also experiments and builds with AI. As a Product Designer and Framer developer, I take products from the first flow to a finished interface, with a design system underneath and a live site when it helps.',
   /** Smaller grey paragraph under the statement. Hidden for now (Dec 2026); set visible to true to show it. */

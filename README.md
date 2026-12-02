@@ -46,6 +46,7 @@ components/              One folder per Figma component, same names as in Figma
   Tag/  NavItem/  FloatingNav/  TopBar/  GetInTouch/  Icon/
   WorkCard/  GalleryShot/  ShotThemeChip/  ShotPreview/  ProjectRow/  SideProjectCard/  SectionHeader/
   TextBlock/  ListItem/  Visual/  MetaItem/  NextProject/  Footer/  ScrollFade/
+  Headshot/              Small headshot above the hero statement
   BrandPattern/          Pattern/Band · Paper and Pattern/Field · Ink, drawn inline so they follow the theme
   ThemeToggle/
   ViewToggle/

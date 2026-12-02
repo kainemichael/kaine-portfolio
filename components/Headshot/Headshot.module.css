@@ -1,0 +1,41 @@
+.headshot {
+  position: relative;
+  display: block;
+  inline-size: calc(var(--space-48) + var(--space-4));
+  block-size: calc(var(--space-48) + var(--space-4));
+}
+
+.back,
+.card {
+  position: absolute;
+  inline-size: var(--space-48);
+  block-size: var(--space-48);
+  border-radius: var(--radius-md);
+}
+
+.back {
+  bottom: 0;
+  left: 0;
+  background: var(--bg-subtle);
+  transform: rotate(3deg);
+}
+
+.card {
+  top: 0;
+  right: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  background: var(--bg-elevated);
+  box-shadow: calc(var(--space-4) * -1) var(--space-4) var(--space-2)
+    color-mix(in srgb, var(--neutral-950) 10%, transparent);
+}
+
+/* Slightly wider than the card and nudged down, as in Figma, so the crop leaves room above the head. */
+.photo {
+  position: absolute;
+  top: 5%;
+  left: 0;
+  inline-size: 104%;
+  block-size: auto;
+  max-inline-size: none;
+}
