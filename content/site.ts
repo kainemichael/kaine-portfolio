@@ -79,7 +79,10 @@ export const experience = {
 export const about = {
   label: 'About',
   heading: 'Design first, then build',
-  body: 'I’ve designed web and product experiences for years, most recently at Ennoble Technologies & Robotics. Today I work freelance with startups, SaaS teams and agencies, and build in Framer when a project needs a live site. I recently moved to Malta from Lagos.',
+  body: [
+    'I’m a product designer and Framer developer, and I recently moved to Malta from Lagos. I design products from the first flow to the finished interface, lead design at Synqop, and build sites in Framer as a Framer Expert.',
+    'Outside client work I build tools for designers, like Kroma, a pair of Figma and Framer plugins that move colour styles and variables between the two. I’ve also set myself a 30-day Framer challenge, a new component or page each day, and before all this I led the design team at Google Developer Student Clubs, Kwara State University.',
+  ],
   services: ['Product design', 'UI design', 'Design systems', 'Framer development'],
 };
 

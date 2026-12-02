@@ -10,7 +10,11 @@ export function About() {
         <h2 id="about-heading" className={styles.heading}>
           {about.heading}
         </h2>
-        <p className={styles.body}>{about.body}</p>
+        <div className={styles.body}>
+          {about.body.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
         <ul className={styles.services} aria-label="Services">
           {about.services.map((service) => (
             <li key={service}>
