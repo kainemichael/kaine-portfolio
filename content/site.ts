@@ -77,7 +77,7 @@ export const experience = {
       period: 'Jul 2023 to Jul 2024',
     },
   ] satisfies { role: string; organisation: string; period?: string }[],
-  /** Placeholder PDF for now; replace public/resume.pdf with the real one. */
+  /** Michael’s CV (public/resume.pdf). Replace the file to update it. */
   resume: { href: '/resume.pdf' },
 };
 
