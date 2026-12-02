@@ -11,6 +11,10 @@ type ButtonProps = {
   icon?: IconName;
   /** Renders a link when set, otherwise a <button>. */
   href?: string;
+  /** Opens the link in a new tab (e.g. a PDF to view). */
+  newTab?: boolean;
+  /** Downloads the linked file instead of opening it. */
+  download?: boolean;
   onClick?: () => void;
 };
 
@@ -20,6 +24,8 @@ export function Button({
   size = 'md',
   icon,
   href,
+  newTab = false,
+  download = false,
   onClick,
 }: ButtonProps) {
   const className = `${styles.button} ${styles[variant]} ${styles[size]}`;
@@ -32,8 +38,14 @@ export function Button({
 
   if (href) {
     const external = /^(https?:|mailto:)/.test(href);
-    return external ? (
-      <a className={className} href={href}>
+    return external || newTab || download ? (
+      <a
+        className={className}
+        href={href}
+        download={download || undefined}
+        target={newTab ? '_blank' : undefined}
+        rel={newTab ? 'noopener' : undefined}
+      >
         {content}
       </a>
     ) : (

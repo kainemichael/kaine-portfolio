@@ -18,6 +18,16 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.rows {
+  border-bottom: 1px solid var(--border-default);
+}
+
+.resume {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+}
+
 .more {
   display: flex;
   justify-content: center;

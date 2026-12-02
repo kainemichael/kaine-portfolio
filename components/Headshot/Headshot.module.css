@@ -1,22 +1,23 @@
 .headshot {
   position: relative;
   display: block;
-  inline-size: calc(var(--space-48) + var(--space-4));
-  block-size: calc(var(--space-48) + var(--space-4));
+  inline-size: calc(var(--space-64) + var(--space-6));
+  block-size: calc(var(--space-64) + var(--space-6));
 }
 
 .back,
 .card {
   position: absolute;
-  inline-size: var(--space-48);
-  block-size: var(--space-48);
-  border-radius: var(--radius-md);
+  inline-size: var(--space-64);
+  block-size: var(--space-64);
+  border-radius: var(--radius-lg);
 }
 
 .back {
   bottom: 0;
   left: 0;
-  background: var(--bg-subtle);
+  /* Stronger than the photo card's outline, so the stack reads in light and dark. */
+  background: var(--border-strong);
   transform: rotate(3deg);
 }
 
@@ -24,9 +25,9 @@
   top: 0;
   right: 0;
   overflow: hidden;
-  border: 1px solid var(--border-default);
+  border: 2px solid var(--border-default);
   background: var(--bg-elevated);
-  box-shadow: calc(var(--space-4) * -1) var(--space-4) var(--space-2)
+  box-shadow: calc(var(--space-6) * -1) var(--space-4) var(--space-4)
     color-mix(in srgb, var(--neutral-950) 10%, transparent);
 }
 

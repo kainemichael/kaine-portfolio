@@ -8,7 +8,7 @@ export function Headshot({ image }: { image: ImageRef }) {
     <span className={styles.headshot}>
       <span className={styles.back} aria-hidden="true" />
       <span className={styles.card}>
-        <Picture image={image} sizes="52px" priority className={styles.photo} />
+        <Picture image={image} sizes="68px" priority className={styles.photo} />
       </span>
     </span>
   );

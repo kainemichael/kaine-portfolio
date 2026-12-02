@@ -46,6 +46,26 @@ export const sections = {
   },
 };
 
+/**
+ * Experience on the landing page (where Side projects was). Leave `period` out
+ * until the dates are confirmed; the row shows without them.
+ */
+export const experience = {
+  title: 'Experience',
+  description: 'Where I’ve worked and studied.',
+  roles: [
+    { role: 'Product Designer', organisation: 'Synqop', period: 'Jun 2026 to present' },
+    { role: 'Product designer and Framer developer', organisation: 'Freelance' },
+    {
+      role: 'Designer, web experiences (part-time)',
+      organisation: 'Ennoble Technologies & Robotics',
+    },
+    { role: 'Student', organisation: 'Kwara State University, Malete', period: '2021 to 2024' },
+  ] satisfies { role: string; organisation: string; period?: string }[],
+  /** Placeholder PDF for now; replace public/resume.pdf with the real one. */
+  resume: { href: '/resume.pdf' },
+};
+
 export const about = {
   label: 'About',
   heading: 'Design first, then build',

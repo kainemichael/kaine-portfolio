@@ -1,6 +1,7 @@
 import { About } from '@/sections/landing/About';
 import { CaseStudies } from '@/sections/landing/CaseStudies';
 import { Contact } from '@/sections/landing/Contact';
+import { Experience } from '@/sections/landing/Experience';
 import { Explorations } from '@/sections/landing/Explorations';
 import { Hero } from '@/sections/landing/Hero';
 import { sections } from '@/content/site';
@@ -15,6 +16,7 @@ export default function LandingPage() {
         <CaseStudies />
         <Explorations />
         {sections.sideProjects.visible && <SideProjects />}
+        <Experience />
       </div>
       <About />
       <Contact />
