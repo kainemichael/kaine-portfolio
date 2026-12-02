@@ -3,6 +3,7 @@ import { CaseStudies } from '@/sections/landing/CaseStudies';
 import { Contact } from '@/sections/landing/Contact';
 import { Explorations } from '@/sections/landing/Explorations';
 import { Hero } from '@/sections/landing/Hero';
+import { sections } from '@/content/site';
 import { SideProjects } from '@/sections/landing/SideProjects';
 import styles from './page.module.css';
 
@@ -13,7 +14,7 @@ export default function LandingPage() {
       <div className={`container ${styles.work}`}>
         <CaseStudies />
         <Explorations />
-        <SideProjects />
+        {sections.sideProjects.visible && <SideProjects />}
       </div>
       <About />
       <Contact />

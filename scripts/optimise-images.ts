@@ -66,12 +66,12 @@ for (const file of files) {
     const base = join(outputDir, `${key}-${w}`);
     const resized = image.clone().resize({ width: w });
     await Promise.all([
-      resized.clone().avif({ quality: 60 }).toFile(`${base}.avif`),
-      resized.clone().webp({ quality: 80 }).toFile(`${base}.webp`),
+      resized.clone().avif({ quality: 72 }).toFile(`${base}.avif`),
+      resized.clone().webp({ quality: 86 }).toFile(`${base}.webp`),
       resized
         .clone()
         .flatten({ background: '#ffffff' })
-        .jpeg({ quality: 82, mozjpeg: true })
+        .jpeg({ quality: 86, mozjpeg: true })
         .toFile(`${base}.jpg`),
     ]);
   }

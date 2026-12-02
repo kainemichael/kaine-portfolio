@@ -71,8 +71,8 @@ export type Shot = {
   /** Exploration name, e.g. "Crate". */
   project: string;
   industry: string;
-  /** Screen name, e.g. "Home". Left out for device mockups, which show the project name only. */
-  title?: string;
+  /** Shot name shown in the caption, e.g. "Shop dashboard". The project name isn't shown there. */
+  title: string;
   /** Landscape 4:3 or portrait 4:5, as exported from Figma. */
   shape: 'landscape' | 'portrait';
   /** The light version, or the only version. */

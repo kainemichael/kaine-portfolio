@@ -10,7 +10,7 @@ const src = (name: string) => `explorations/${name}`;
 export const shots: Shot[] = [
   {
     project: 'Onda',
-    title: 'Home',
+    title: 'Merchant dashboard',
     industry: 'Fintech',
     shape: 'landscape',
     image: {
@@ -44,6 +44,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Onda',
+    title: 'Mobile home',
     industry: 'Fintech',
     shape: 'portrait',
     image: {
@@ -53,7 +54,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Crate',
-    title: 'Home',
+    title: 'Shop dashboard',
     industry: 'E-commerce',
     shape: 'landscape',
     image: {
@@ -77,7 +78,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Pip',
-    title: 'Rewards',
+    title: 'Rewards and missions',
     industry: 'iGaming · Crypto',
     shape: 'landscape',
     image: {
@@ -91,6 +92,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Tend',
+    title: 'Choose a time',
     industry: 'Health tech',
     shape: 'landscape',
     image: {
@@ -138,6 +140,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Pip',
+    title: 'Rewards',
     industry: 'iGaming · Crypto',
     shape: 'portrait',
     image: { src: src('mockup-pip-rewards'), alt: "Pip's rewards screen on an angled iPhone." },
@@ -168,7 +171,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Onda',
-    title: 'Mobile',
+    title: 'Home, payout and dispute',
     industry: 'Fintech',
     shape: 'landscape',
     image: {
@@ -178,6 +181,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Crate',
+    title: 'Orders',
     industry: 'E-commerce',
     shape: 'portrait',
     image: {
@@ -211,7 +215,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Crate',
-    title: 'Mobile',
+    title: 'Home, orders and search',
     industry: 'E-commerce',
     shape: 'landscape',
     image: {
@@ -225,6 +229,7 @@ export const shots: Shot[] = [
   },
   {
     project: 'Tend',
+    title: 'Care thread on mobile',
     industry: 'Health tech',
     shape: 'portrait',
     image: { src: src('mockup-tend-care-thread'), alt: "Tend's care thread on an angled iPhone." },

@@ -37,6 +37,8 @@ export const sections = {
     link: 'Load more',
   },
   sideProjects: {
+    /** Hidden for now (Dec 2026). Set to true to show the section on the landing page again. */
+    visible: false,
     title: 'Side projects',
     description: 'Tools and experiments I build on the side, not always design.',
   },

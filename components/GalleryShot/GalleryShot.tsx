@@ -11,10 +11,11 @@ type GalleryShotProps = {
   priority?: boolean;
 };
 
-/** One shot in the Explorations gallery: the image, then name and industry. */
+/** One shot in the Explorations gallery: the image, then the shot name and industry. */
 export function GalleryShot({ shot, sizes, priority = false }: GalleryShotProps) {
   const { project, title, industry, shape, image, dark } = shot;
-  const name = title ? `${project} · ${title}` : project;
+  /** The chip names the project too, for context when it's read on its own. */
+  const chipLabel = `${project} · ${title}`;
   const picture = (ref: typeof image) => (
     <Picture image={ref} sizes={sizes} priority={priority} className={styles.image} />
   );
@@ -23,13 +24,13 @@ export function GalleryShot({ shot, sizes, priority = false }: GalleryShotProps)
     <figure className={`${styles.shot} ${styles[shape]}`}>
       <div className={styles.media}>
         {dark ? (
-          <ShotModes light={picture(image)} dark={picture(dark)} label={name} />
+          <ShotModes light={picture(image)} dark={picture(dark)} label={chipLabel} />
         ) : (
           picture(image)
         )}
       </div>
       <figcaption className={styles.caption}>
-        <span className={styles.name}>{name}</span>
+        <span className={styles.name}>{title}</span>
         <span className={styles.industry}>{industry}</span>
       </figcaption>
     </figure>
