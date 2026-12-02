@@ -4,7 +4,7 @@ import { Contact } from '@/sections/landing/Contact';
 import { Experience } from '@/sections/landing/Experience';
 import { Explorations } from '@/sections/landing/Explorations';
 import { Hero } from '@/sections/landing/Hero';
-import { sections } from '@/content/site';
+import { about, sections } from '@/content/site';
 import { SideProjects } from '@/sections/landing/SideProjects';
 import styles from './page.module.css';
 
@@ -18,7 +18,7 @@ export default function LandingPage() {
         {sections.sideProjects.visible && <SideProjects />}
         <Experience />
       </div>
-      <About />
+      {about.visible && <About />}
       <Contact />
     </>
   );

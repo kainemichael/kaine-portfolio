@@ -77,6 +77,8 @@ export const experience = {
 };
 
 export const about = {
+  /** Hidden for now (Dec 2026): the section, its nav tab and the hero's About me button. Set to true to bring them back. */
+  visible: false,
   label: 'About',
   heading: 'Design first, then build',
   body: [

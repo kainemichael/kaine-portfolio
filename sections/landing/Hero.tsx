@@ -1,6 +1,6 @@
 import { Button } from '@/components/Button';
 import { Headshot } from '@/components/Headshot';
-import { hero } from '@/content/site';
+import { about, hero } from '@/content/site';
 import styles from './Hero.module.css';
 
 export function Hero() {
@@ -15,9 +15,11 @@ export function Hero() {
       {hero.background.visible && <p className={styles.background}>{hero.background.text}</p>}
       <div className={styles.actions}>
         <Button href="/work/">View work</Button>
-        <Button href="/#about" variant="secondary">
-          About me
-        </Button>
+        {about.visible && (
+          <Button href="/#about" variant="secondary">
+            About me
+          </Button>
+        )}
       </div>
     </section>
   );

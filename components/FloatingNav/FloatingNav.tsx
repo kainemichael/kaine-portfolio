@@ -2,16 +2,20 @@
 
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { about } from '@/content/site';
 import { NavItem } from '../NavItem';
 import { ThemeToggle } from '../ThemeToggle';
 import styles from './FloatingNav.module.css';
 
 const ABOUT_ID = 'about';
 
-/** Home · Work · About, then the theme toggle. About lights up while the About section is on screen. */
+/**
+ * Home · Work · About, then the theme toggle. About lights up while the About section
+ * is on screen, and is left out while the section is hidden.
+ */
 export function FloatingNav() {
   const pathname = usePathname();
-  const aboutInView = useSectionInView(ABOUT_ID, pathname === '/');
+  const aboutInView = useSectionInView(ABOUT_ID, about.visible && pathname === '/');
 
   const active = pathname.startsWith('/work')
     ? 'work'
@@ -25,13 +29,15 @@ export function FloatingNav() {
     <nav className={styles.nav} aria-label="Main">
       <NavItem label="Home" icon="home" href="/" active={active === 'home'} collapseLabel />
       <NavItem label="Work" icon="work" href="/work/" active={active === 'work'} collapseLabel />
-      <NavItem
-        label="About"
-        icon="about"
-        href={`/#${ABOUT_ID}`}
-        active={active === 'about'}
-        collapseLabel
-      />
+      {about.visible && (
+        <NavItem
+          label="About"
+          icon="about"
+          href={`/#${ABOUT_ID}`}
+          active={active === 'about'}
+          collapseLabel
+        />
+      )}
       <span className={styles.divider} aria-hidden="true" />
       <ThemeToggle />
     </nav>
