@@ -11,7 +11,7 @@ import { vanta } from './vanta';
  * "Next project" chain, which loops from the last project back to the first.
  * To add a case study, create a file next to these and add it here.
  */
-export const caseStudies: CaseStudy[] = [rivo, vanta, synqop, orbitfi, kestrel, passage];
+export const caseStudies: CaseStudy[] = [rivo, passage, vanta, synqop, orbitfi, kestrel];
 
 export const getCaseStudy = (slug: string) => caseStudies.find((p) => p.slug === slug);
 

@@ -24,7 +24,6 @@ export const synqop: CaseStudy = {
     { key: 'Timeline', value: 'June 2026 to now' },
     { key: 'Status', value: 'Live, pre-pilot' },
   ],
-  featured: true,
   cover: {
     src: 'covers/synqop',
     alt: 'Synqop programme overview on desktop and the Needs Attention list on mobile, with sample data.',

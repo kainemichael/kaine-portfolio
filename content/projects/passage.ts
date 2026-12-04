@@ -20,6 +20,7 @@ export const passage: CaseStudy = {
   role: 'Product designer',
   year: '2026',
   tags: ['iOS app', 'Concept'],
+  featured: true,
   meta: [
     { key: 'Type', value: 'Self-initiated concept' },
     { key: 'Platform', value: 'iOS app, light and dark' },
