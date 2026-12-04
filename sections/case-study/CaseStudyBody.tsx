@@ -16,6 +16,7 @@ export function CaseStudyBody({ blocks }: { blocks: Block[] }) {
               <Visual
                 key={index}
                 image={block.image}
+                dark={block.dark}
                 caption={block.caption}
                 priority={index === 0}
               />

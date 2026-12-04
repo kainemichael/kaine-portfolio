@@ -108,6 +108,12 @@
         },
         "green/400": {
           "Value": "#4ade80"
+        },
+        "project/passage": {
+          "Value": "#2160ff"
+        },
+        "project/passage-light": {
+          "Value": "#5b8bff"
         }
       }
     },
@@ -209,6 +215,10 @@
         "status/available": {
           "Light": "{green/600}",
           "Dark": "{green/400}"
+        },
+        "accent/passage": {
+          "Light": "{project/passage}",
+          "Dark": "{project/passage-light}"
         }
       }
     },

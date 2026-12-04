@@ -35,7 +35,9 @@ for (const project of caseStudies) {
   if (!project.industry.trim()) problems.push(`${project.slug}: missing industry`);
   const images = [
     project.cover,
-    ...project.blocks.flatMap((b) => (b.type === 'visual' ? [b.image] : [])),
+    ...project.blocks.flatMap((b) =>
+      b.type === 'visual' ? [b.image, ...(b.dark ? [b.dark] : [])] : [],
+    ),
   ];
   for (const image of images) {
     if (!image.alt.trim()) problems.push(`${project.slug}: ${image.src} has no alt text`);

@@ -30,6 +30,8 @@ export type Block =
   | {
       type: 'visual';
       image: ImageRef;
+      /** Shown instead of `image` when the site is in dark mode. */
+      dark?: ImageRef;
       caption?: string;
     };
 

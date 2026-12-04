@@ -27,6 +27,17 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       1600
     ]
   },
+  "covers/passage": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      960,
+      1280,
+      1600
+    ]
+  },
   "covers/rivo": {
     "width": 1600,
     "height": 1200,
@@ -605,6 +616,174 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     "widths": [
       640,
       1280,
+      2560
+    ]
+  },
+  "passage/01-hero": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/01-hero-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/02-getting-in": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/02-getting-in-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/03-discover": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/03-discover-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/04-quote-and-booking": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/04-quote-and-booking-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/05-trip": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/05-trip-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/06-recovery": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/06-recovery-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/07-messages": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
+      2560
+    ]
+  },
+  "passage/07-messages-dark": {
+    "width": 2560,
+    "height": 1600,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2400,
       2560
     ]
   },

@@ -41,6 +41,8 @@
   --project-kestrel-light: #e07a45;
   --green-600: #16a34a;
   --green-400: #4ade80;
+  --project-passage: #2160ff;
+  --project-passage-light: #5b8bff;
 
   /* Theme · Light */
   --bg-page: var(--neutral-0);
@@ -67,6 +69,7 @@
   --accent-orbitfi: var(--project-orbit-light);
   --accent-kestrel: var(--project-kestrel);
   --status-available: var(--green-600);
+  --accent-passage: var(--project-passage);
 
   /* Layout · Desktop */
   --space-0: 0;
@@ -167,6 +170,7 @@
   --accent-orbitfi: var(--project-orbit);
   --accent-kestrel: var(--project-kestrel-light);
   --status-available: var(--green-400);
+  --accent-passage: var(--project-passage-light);
 }
 
 @media (max-width: 767px) {

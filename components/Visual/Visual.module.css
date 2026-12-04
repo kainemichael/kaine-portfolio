@@ -19,6 +19,16 @@
   object-fit: cover;
 }
 
+/* Light and dark versions: the one that doesn't match the theme isn't shown (or downloaded, when lazy). */
+.dark,
+:global([data-theme='dark']) .light {
+  display: none;
+}
+
+:global([data-theme='dark']) .dark {
+  display: block;
+}
+
 .caption {
   font: var(--type-small);
   color: var(--text-tertiary);
