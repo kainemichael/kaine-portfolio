@@ -8,17 +8,23 @@
   padding-bottom: var(--space-120);
 }
 
-.intro {
+.lead {
   display: flex;
   flex-direction: column;
   gap: calc(var(--space-16) + var(--space-2));
 }
 
-.statement {
+.heading {
   max-width: var(--measure-display);
   font: var(--type-h2);
   letter-spacing: var(--type-h2-tracking);
   color: var(--text-primary);
+}
+
+.intro {
+  max-width: var(--measure-display);
+  font: var(--type-body-l);
+  color: var(--text-secondary);
 }
 
 .background {
