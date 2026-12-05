@@ -6,7 +6,7 @@ export const sideProjects: SideProject[] = [
     kind: 'Design system · Figma · React',
     status: 'In progress',
     description:
-      'A design system I design in Figma and build in React side by side: tokens, components and docs from one source of truth. Five components are live and installable with the shadcn CLI, with more on the way.',
+      'A design system for Figma and React: tokens, components and docs from one source of truth. Five components are live in React and installable with the shadcn CLI. The Figma kit is on the way.',
     collaborator: 'Solo',
     href: 'https://cove.kainee.pro',
     art: {
