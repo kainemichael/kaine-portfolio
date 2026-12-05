@@ -2,10 +2,9 @@
  * 29 days of Framer: one build a day from @IwuezeAmarachi's 30 day challenge.
  * Day 30 was a portfolio, so it is left out here.
  *
- * Media is optional per day. Drop files in and set the paths:
- *   poster  public/images/challenge/day-01.jpg  (the still shown at rest)
- *   video   public/videos/challenge/day-01.mp4  (plays muted on hover)
- * Until a day has a poster, its card shows the day number instead.
+ * Each day's still lives at public/images/stills/day-01.jpg (1200 x 750) and is
+ * filled in below. A day can set its own `poster` to override it, and a `video`
+ * (plays muted on hover) once the recordings are ready.
  */
 
 export type ChallengeDay = {
@@ -34,7 +33,7 @@ export const challenge = {
 
 const x = (id: string) => `https://x.com/kainemichaell/status/${id}`;
 
-export const challengeDays: ChallengeDay[] = [
+const days: ChallengeDay[] = [
   {
     day: 1,
     title: 'Koffi page',
@@ -275,3 +274,10 @@ export const challengeDays: ChallengeDay[] = [
     post: x('2093657891827798268'),
   },
 ];
+
+const still = (day: number) => `/images/stills/day-${String(day).padStart(2, '0')}.jpg`;
+
+export const challengeDays: ChallengeDay[] = days.map((d) => ({
+  ...d,
+  poster: d.poster ?? still(d.day),
+}));

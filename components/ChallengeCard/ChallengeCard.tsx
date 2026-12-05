@@ -54,6 +54,8 @@ export function ChallengeCard({ day, title, summary, preview, post, poster, vide
             src={poster}
             alt={`Day ${day}: ${title}`}
             className={styles.poster}
+            width={1200}
+            height={750}
             loading={day <= 3 ? 'eager' : 'lazy'}
           />
         ) : (
