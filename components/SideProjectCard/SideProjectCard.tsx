@@ -10,6 +10,7 @@ type SideProjectCardProps = {
   collaborator: string;
   href?: string;
   image?: ImageRef;
+  art?: ImageRef;
 };
 
 /** Horizontal on desktop, stacked on mobile. "View →" only shows when there is a link. */
@@ -21,12 +22,17 @@ export function SideProjectCard({
   collaborator,
   href,
   image,
+  art,
 }: SideProjectCardProps) {
   return (
     <article className={styles.card}>
       <div className={styles.media}>
         {image ? (
           <Picture image={image} sizes="(max-width: 767px) 100vw, 240px" className={styles.image} />
+        ) : art ? (
+          // A vector file: one file serves every size, so no srcset is needed.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`/images/${art.src}`} alt={art.alt} className={styles.image} loading="lazy" />
         ) : (
           <span className={styles.placeholder} aria-hidden="true">
             Image

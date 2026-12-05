@@ -1,19 +1,17 @@
 import type { SideProject } from './types';
 
-/** Placeholder content from Figma. Replace with real projects when ready. */
 export const sideProjects: SideProject[] = [
   {
-    title: 'Side project one',
-    kind: 'Tool · Figma plugin',
-    status: 'Live',
-    description: 'Placeholder: a small tool I built to speed up a design task. Real copy to come.',
+    title: 'Cove UI',
+    kind: 'Design system · React',
+    status: 'v0.1',
+    description:
+      'An open-source React design system, built in Figma and code side by side. Five components so far, with squircle corners and a warm Ember palette, installed with the shadcn CLI so you own the code.',
     collaborator: 'Solo',
-  },
-  {
-    title: 'Side project two',
-    kind: 'Web app · Dev',
-    status: 'In progress',
-    description: 'Placeholder: something built with a friend, from idea to a working prototype.',
-    collaborator: 'With Abdulhameed',
+    href: 'https://cove.kainee.pro',
+    art: {
+      src: 'side-projects/cove-ui.svg',
+      alt: 'The Cove UI key cap logo above a button, a switch and a badge',
+    },
   },
 ];

@@ -92,4 +92,6 @@ export type SideProject = {
   collaborator: string;
   href?: string;
   image?: ImageRef;
+  /** Vector artwork served as-is from public/images (e.g. "side-projects/cove-ui.svg"). Used when there is no raster `image`. */
+  art?: ImageRef;
 };
