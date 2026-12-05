@@ -10,12 +10,14 @@ type FileCabinetProps = {
   interval?: number;
 };
 
-/** How many files sit either side of the one being looked at. Others are hidden and not loaded. */
-const REACH = 6;
+/** How many files stand in front of and behind the one being looked at. Others are hidden and not loaded. */
+const FRONT = 2;
+const BACK = 6;
 
 /**
- * The stills stand side by side in 3D like files in a drawer, angled to face right.
- * Every few seconds the next one lifts up, as if someone is pulling it out to look.
+ * The stills stand in a row like files in an open drawer, seen from above and a little
+ * to the side. Every few seconds the next one rises out of the middle of the row, as if
+ * someone is pulling it out to look.
  * Pauses off screen and when the tab is hidden; with reduced motion it stays still.
  */
 export function FileCabinet({ files, interval = 2200 }: FileCabinetProps) {
@@ -43,26 +45,30 @@ export function FileCabinet({ files, interval = 2200 }: FileCabinetProps) {
 
   return (
     <div ref={ref} className={styles.stage} aria-hidden="true">
-      {files.map((src, i) => {
-        // Signed distance from the active file, wrapping round the drawer.
-        let d = (i - active + n) % n;
-        if (d > n / 2) d -= n;
-        const near = Math.abs(d) <= REACH;
-        return (
-          <div
-            key={src}
-            className={styles.file}
-            data-active={d === 0 || undefined}
-            data-far={!near || undefined}
-            style={{ '--d': d, zIndex: d === 0 ? 200 : 100 + d } as React.CSSProperties}
-          >
-            {near && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={src} alt="" className={styles.image} loading="lazy" decoding="async" />
-            )}
-          </div>
-        );
-      })}
+      <div className={styles.drawer}>
+        {files.map((src, i) => {
+          // Signed distance from the active file, wrapping round the drawer.
+          let d = (i - active + n) % n;
+          if (d > n / 2) d -= n;
+          const near = d >= -FRONT && d <= BACK;
+          // Files behind fade into the drawer; files in front stay solid.
+          const fade = d > 0 ? 1 - d * 0.11 : 1;
+          return (
+            <div
+              key={src}
+              className={styles.file}
+              data-active={d === 0 || undefined}
+              data-far={!near || undefined}
+              style={{ '--d': d, '--fade': fade } as React.CSSProperties}
+            >
+              {near && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={src} alt="" className={styles.image} loading="lazy" decoding="async" />
+              )}
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }
