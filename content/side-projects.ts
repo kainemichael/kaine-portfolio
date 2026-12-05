@@ -14,4 +14,17 @@ export const sideProjects: SideProject[] = [
       alt: 'The Cove UI key cap logo above a button, a switch and a badge',
     },
   },
+  {
+    title: '29 days of Framer',
+    kind: 'Challenge · Framer',
+    status: 'Complete',
+    description:
+      'One Framer build a day for 29 days, from Amarachi Iwueze’s daily build challenge: hero sections, menus, galleries and interactions, all live.',
+    collaborator: 'Hosted by Amarachi Iwueze',
+    href: '/side-projects/29-days-framer/',
+    art: {
+      src: 'side-projects/29-days-framer.svg',
+      alt: 'A grid of twenty nine numbered tiles, the last one highlighted',
+    },
+  },
 ];
