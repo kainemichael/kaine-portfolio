@@ -1,4 +1,7 @@
 import type { ImageRef } from '@/content/types';
+import { CoveArt } from '@/components/CoveArt';
+import { FileCabinet } from '@/components/FileCabinet';
+import { challengeDays } from '@/content/challenge';
 import { Picture } from '@/lib/Picture';
 import styles from './SideProjectCard.module.css';
 
@@ -11,6 +14,7 @@ type SideProjectCardProps = {
   href?: string;
   image?: ImageRef;
   art?: ImageRef;
+  visual?: 'cove' | 'cabinet';
 };
 
 /** Horizontal on desktop, stacked on mobile. "View →" only shows when there is a link. */
@@ -23,11 +27,19 @@ export function SideProjectCard({
   href,
   image,
   art,
+  visual,
 }: SideProjectCardProps) {
   return (
     <article className={styles.card}>
       <div className={styles.media}>
-        {image ? (
+        {visual === 'cove' ? (
+          <CoveArt label={art?.alt ?? title} />
+        ) : visual === 'cabinet' ? (
+          <>
+            <FileCabinet files={challengeDays.flatMap((d) => (d.poster ? [d.poster] : []))} />
+            <span className="visually-hidden">{art?.alt}</span>
+          </>
+        ) : image ? (
           <Picture image={image} sizes="(max-width: 767px) 100vw, 240px" className={styles.image} />
         ) : art ? (
           // A vector file: one file serves every size, so no srcset is needed.

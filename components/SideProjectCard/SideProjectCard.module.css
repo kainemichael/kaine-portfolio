@@ -12,7 +12,7 @@
   display: grid;
   place-items: center;
   overflow: hidden;
-  background: var(--border-default);
+  background: var(--bg-elevated);
 }
 
 /* Fills the media box, so the box sets the shape and the image crops to it. */

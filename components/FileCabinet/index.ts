@@ -1,0 +1,1 @@
+export { FileCabinet } from './FileCabinet';

@@ -1,0 +1,1 @@
+export { CoveArt } from './CoveArt';

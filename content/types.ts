@@ -94,4 +94,6 @@ export type SideProject = {
   image?: ImageRef;
   /** Vector artwork served as-is from public/images (e.g. "side-projects/cove-ui.svg"). Used when there is no raster `image`. */
   art?: ImageRef;
+  /** A built-in visual drawn in code instead of an image. It follows the light or dark theme. */
+  visual?: 'cove' | 'cabinet';
 };
