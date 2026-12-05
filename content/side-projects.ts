@@ -3,10 +3,10 @@ import type { SideProject } from './types';
 export const sideProjects: SideProject[] = [
   {
     title: 'Cove UI',
-    kind: 'Design system · React',
-    status: 'v0.1',
+    kind: 'Design system · Figma · React',
+    status: 'In progress',
     description:
-      'An open-source React design system, built in Figma and code side by side. Five components so far, with squircle corners and a warm Ember palette, installed with the shadcn CLI so you own the code.',
+      'A design system I design in Figma and build in React side by side: tokens, components and docs from one source of truth. Five components are live and installable with the shadcn CLI, with more on the way.',
     collaborator: 'Solo',
     href: 'https://cove.kainee.pro',
     art: {
