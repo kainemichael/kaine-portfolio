@@ -43,6 +43,8 @@
   --green-400: #4ade80;
   --project-passage: #2160ff;
   --project-passage-light: #5b8bff;
+  --project-daves: #ec1e24;
+  --project-daves-light: #ff5a5f;
 
   /* Theme · Light */
   --bg-page: var(--neutral-0);
@@ -70,6 +72,7 @@
   --accent-kestrel: var(--project-kestrel);
   --status-available: var(--green-600);
   --accent-passage: var(--project-passage);
+  --accent-daves: var(--project-daves);
 
   /* Layout · Desktop */
   --space-0: 0;
@@ -171,6 +174,7 @@
   --accent-kestrel: var(--project-kestrel-light);
   --status-available: var(--green-400);
   --accent-passage: var(--project-passage-light);
+  --accent-daves: var(--project-daves-light);
 }
 
 @media (max-width: 767px) {

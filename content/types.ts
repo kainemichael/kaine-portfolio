@@ -65,6 +65,11 @@ export type CaseStudy = {
   cover: ImageRef;
   /** Featured case studies appear on the landing page. */
   featured?: boolean;
+  /**
+   * Reachable only by its link: left out of Work, the landing page, the sitemap and
+   * search engines. For work shared privately, such as a concept made for one application.
+   */
+  unlisted?: boolean;
   blocks: Block[];
 };
 

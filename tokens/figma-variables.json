@@ -114,6 +114,12 @@
         },
         "project/passage-light": {
           "Value": "#5b8bff"
+        },
+        "project/daves": {
+          "Value": "#ec1e24"
+        },
+        "project/daves-light": {
+          "Value": "#ff5a5f"
         }
       }
     },
@@ -219,6 +225,10 @@
         "accent/passage": {
           "Light": "{project/passage}",
           "Dark": "{project/passage-light}"
+        },
+        "accent/daves": {
+          "Light": "{project/daves}",
+          "Dark": "{project/daves-light}"
         }
       }
     },

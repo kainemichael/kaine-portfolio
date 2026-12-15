@@ -1,4 +1,5 @@
 import type { CaseStudy } from '../types';
+import { daves } from './daves';
 import { kestrel } from './kestrel';
 import { orbitfi } from './orbitfi';
 import { passage } from './passage';
@@ -13,7 +14,13 @@ import { vanta } from './vanta';
  */
 export const caseStudies: CaseStudy[] = [rivo, passage, vanta, synqop, orbitfi, kestrel];
 
-export const getCaseStudy = (slug: string) => caseStudies.find((p) => p.slug === slug);
+/** Pages shared by link only (see `CaseStudy.unlisted`). They get a URL but no number or place in the lists. */
+export const unlistedCaseStudies: CaseStudy[] = [daves];
+
+/** Every page that gets built, listed or not. */
+export const allCaseStudies: CaseStudy[] = [...caseStudies, ...unlistedCaseStudies];
+
+export const getCaseStudy = (slug: string) => allCaseStudies.find((p) => p.slug === slug);
 
 /** "01", "02"… from the project's position in the list. */
 export const caseStudyNumber = (project: CaseStudy) =>
@@ -21,6 +28,8 @@ export const caseStudyNumber = (project: CaseStudy) =>
 
 export const nextCaseStudy = (project: CaseStudy): CaseStudy => {
   const index = caseStudies.indexOf(project);
+  // An unlisted page has no place in the chain, so it leads to the first case study.
+  if (index === -1) return caseStudies[0] ?? project;
   return caseStudies[(index + 1) % caseStudies.length] ?? project;
 };
 
