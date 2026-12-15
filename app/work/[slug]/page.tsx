@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { NextProject } from '@/components/NextProject';
-import { caseStudies, getCaseStudy, nextCaseStudy } from '@/content/projects';
+import { allCaseStudies, getCaseStudy, nextCaseStudy } from '@/content/projects';
 import { CaseStudyBody } from '@/sections/case-study/CaseStudyBody';
 import { CaseStudyHero } from '@/sections/case-study/CaseStudyHero';
 
@@ -10,7 +10,7 @@ type Params = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return caseStudies.map((project) => ({ slug: project.slug }));
+  return allCaseStudies.map((project) => ({ slug: project.slug }));
 }
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     title: project.title,
     description: project.summary,
     openGraph: { title: `${project.title}: ${project.tagline}`, description: project.summary },
+    ...(project.unlisted ? { robots: { index: false, follow: false } } : {}),
   };
 }
 

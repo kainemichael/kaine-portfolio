@@ -9,6 +9,17 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       240
     ]
   },
+  "covers/daves": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      640,
+      800,
+      960,
+      1280,
+      1600
+    ]
+  },
   "covers/kestrel": {
     "width": 1600,
     "height": 1200,
@@ -63,6 +74,110 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       640,
       800,
       1600
+    ]
+  },
+  "daves/01-billboard-mockup": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/02-billboard-artwork": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/03-portrait-poster": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/04-pizza-box": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/05-packaging-artwork": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/06-dieline": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/07-pizza-posts": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
+    ]
+  },
+  "daves/08-receipt-post": {
+    "width": 3200,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600,
+      1920,
+      2400,
+      3200
     ]
   },
   "explorations/crate-home-dark": {

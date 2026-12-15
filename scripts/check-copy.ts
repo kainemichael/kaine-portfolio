@@ -9,7 +9,7 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { shots } from '../content/explorations';
-import { caseStudies } from '../content/projects';
+import { allCaseStudies as caseStudies } from '../content/projects';
 
 const root = resolve(import.meta.dirname, '..');
 const problems: string[] = [];
