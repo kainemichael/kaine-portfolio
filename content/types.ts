@@ -102,3 +102,19 @@ export type SideProject = {
   /** A built-in visual drawn in code instead of an image. It follows the light or dark theme. */
   visual?: 'cove' | 'cabinet';
 };
+
+/** Kinds of graphic design work, used as the filters on the graphics page. */
+export type GraphicCategory = 'Brand' | 'Campaigns' | 'Packaging' | 'Social' | 'Motion';
+
+/** One piece on the graphics page (graphics.kainee.pro). */
+export type GraphicItem = {
+  /** Project name, e.g. "daves". */
+  project: string;
+  /** What the piece is, e.g. "Billboard". */
+  title: string;
+  category: GraphicCategory;
+  /** A 6:5 still. For a video it is also the poster shown before it plays. */
+  image: ImageRef;
+  /** A looping, muted video (path under /public), played in place of the still. */
+  video?: string;
+};
