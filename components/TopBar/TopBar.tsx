@@ -4,13 +4,18 @@ import styles from './TopBar.module.css';
 type TopBarProps = {
   name: string;
   role: string;
+  /**
+   * Where the name links. Defaults to the site home. The graphics subdomain passes its
+   * full address, so the link reloads the page there instead of routing to the main site.
+   */
+  href?: string;
 };
 
 /** Name pill fixed to the top left. The role is hidden on mobile. */
-export function TopBar({ name, role }: TopBarProps) {
+export function TopBar({ name, role, href = '/' }: TopBarProps) {
   return (
     <header className={styles.bar}>
-      <Link href="/" className={styles.link} aria-label={`${name}, home`}>
+      <Link href={href} className={styles.link} aria-label={`${name}, home`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className={styles.logo}

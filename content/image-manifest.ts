@@ -536,6 +536,138 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       2400
     ]
   },
+  "graphics/daves-billboard-artwork": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-billboard-mockup": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-dieline": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-packaging-artwork": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-pizza-box": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-pizza-posts": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-portrait-poster": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/daves-receipt-post": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/gamestate-blokk": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/gamestate-blokk-poses": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/gamestate-wordmark": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
   "kestrel/01-hero": {
     "width": 2560,
     "height": 1600,
