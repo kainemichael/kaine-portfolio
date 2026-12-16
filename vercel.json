@@ -1,20 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
+      "src": "^/$",
       "has": [{ "type": "host", "value": "graphics.kainee.pro" }],
-      "destination": "/graphics/"
+      "dest": "/graphics/index.html"
     },
     {
-      "source": "/:slug(gamestate|daves|buyflowers)/",
+      "src": "^/(gamestate|daves|buyflowers)/?$",
       "has": [{ "type": "host", "value": "graphics.kainee.pro" }],
-      "destination": "/graphics/:slug/"
-    },
-    {
-      "source": "/:slug(gamestate|daves|buyflowers)",
-      "has": [{ "type": "host", "value": "graphics.kainee.pro" }],
-      "destination": "/graphics/:slug/"
+      "dest": "/graphics/$1/index.html"
     }
   ]
 }
