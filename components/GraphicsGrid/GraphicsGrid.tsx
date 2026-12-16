@@ -1,6 +1,7 @@
-import type { GraphicCategory, GraphicItem } from '@/content/types';
+import type { GraphicCategory, GraphicItem, ImageRef } from '@/content/types';
 import { Picture, sourcesFor } from '@/lib/Picture';
 import { GraphicsFilter } from './GraphicsFilter';
+import { SlideViewer, type Slide } from './SlideViewer';
 import styles from './GraphicsGrid.module.css';
 
 type GraphicsGridProps = {
@@ -10,6 +11,16 @@ type GraphicsGridProps = {
 
 const SIZES = '(max-width: 767px) 100vw, 640px';
 const GRID_ID = 'graphics-grid';
+
+/** Resolves slide images on the server, so the viewer gets plain sources. */
+function toSlides(images: ImageRef[]): Slide[] {
+  return images.flatMap((image) => {
+    const sources = sourcesFor(image);
+    if (!sources) return [];
+    const { avif, webp, jpg, src, width, height } = sources;
+    return [{ alt: image.alt, src, srcSet: { avif, webp, jpg }, width, height }];
+  });
+}
 
 /**
  * The graphics page: filter tags, then a two-column grid of 6:5 pieces (one column on
@@ -37,6 +48,19 @@ export function GraphicsGrid({ items, categories }: GraphicsGridProps) {
                     playsInline
                     preload="metadata"
                   />
+                ) : item.slides ? (
+                  <SlideViewer
+                    label={`${item.project} · ${item.title}`}
+                    noun={item.slides.noun}
+                    slides={toSlides(item.slides.images)}
+                  >
+                    <Picture
+                      image={item.image}
+                      sizes={SIZES}
+                      priority={index < 2}
+                      className={styles.image}
+                    />
+                  </SlideViewer>
                 ) : (
                   <Picture
                     image={item.image}

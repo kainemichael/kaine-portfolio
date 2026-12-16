@@ -117,4 +117,10 @@ export type GraphicItem = {
   image: ImageRef;
   /** A looping, muted video (path under /public), played in place of the still. */
   video?: string;
+  /**
+   * The full set behind the cover: carousel slides, campaign sizes or template pages.
+   * The card opens into a viewer showing them at their own size and shape. A single image
+   * opens full size, for pieces shown on a board in the grid.
+   */
+  slides?: { noun: 'slides' | 'pages' | 'designs' | 'banners' | 'posters'; images: ImageRef[] };
 };

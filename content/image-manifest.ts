@@ -536,6 +536,66 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       2400
     ]
   },
+  "graphics/church-posters": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/church-posters-01": {
+    "width": 2160,
+    "height": 2700,
+    "widths": [
+      640,
+      960,
+      1080,
+      1280,
+      1920,
+      2160
+    ]
+  },
+  "graphics/church-posters-02": {
+    "width": 2160,
+    "height": 2700,
+    "widths": [
+      640,
+      960,
+      1080,
+      1280,
+      1920,
+      2160
+    ]
+  },
+  "graphics/church-posters-03": {
+    "width": 2160,
+    "height": 2700,
+    "widths": [
+      640,
+      960,
+      1080,
+      1280,
+      1920,
+      2160
+    ]
+  },
+  "graphics/church-posters-04": {
+    "width": 2160,
+    "height": 2970,
+    "widths": [
+      640,
+      960,
+      1080,
+      1280,
+      1920,
+      2160
+    ]
+  },
   "graphics/daves-billboard-artwork": {
     "width": 2400,
     "height": 2000,
@@ -666,6 +726,125 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       1280,
       1920,
       2400
+    ]
+  },
+  "graphics/ikorodu-tech": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/ikorodu-tech-01": {
+    "width": 2160,
+    "height": 2688,
+    "widths": [
+      640,
+      960,
+      1080,
+      1280,
+      1920,
+      2160
+    ]
+  },
+  "graphics/ikorodu-tech-02": {
+    "width": 2160,
+    "height": 2882,
+    "widths": [
+      640,
+      960,
+      1080,
+      1280,
+      1920,
+      2160
+    ]
+  },
+  "graphics/niola": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/niola-01": {
+    "width": 4096,
+    "height": 4096,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2048,
+      2400,
+      4096
+    ]
+  },
+  "graphics/timyshots": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/timyshots-01": {
+    "width": 3334,
+    "height": 4168,
+    "widths": [
+      640,
+      960,
+      1280,
+      1667,
+      1920,
+      2400,
+      3334
+    ]
+  },
+  "graphics/zybra": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/zybra-01": {
+    "width": 1360,
+    "height": 766,
+    "widths": [
+      640,
+      680,
+      960,
+      1280,
+      1360
+    ]
+  },
+  "graphics/zybra-02": {
+    "width": 1124,
+    "height": 412,
+    "widths": [
+      562,
+      640,
+      960,
+      1124
     ]
   },
   "kestrel/01-hero": {
