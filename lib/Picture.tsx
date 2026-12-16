@@ -16,6 +16,7 @@ type PictureProps = {
  * labelled box so layouts hold their shape.
  */
 export type ImageSources = {
+  /** Empty for images exported without AVIF (lean mode). */
   avif: string;
   webp: string;
   jpg: string;
@@ -32,7 +33,7 @@ export function sourcesFor(image: ImageRef): ImageSources | null {
   const srcSet = (ext: string) =>
     entry.widths.map((w) => `/images/${image.src}-${w}.${ext} ${w}w`).join(', ');
   return {
-    avif: srcSet('avif'),
+    avif: entry.avif === false ? '' : srcSet('avif'),
     webp: srcSet('webp'),
     jpg: srcSet('jpg'),
     src: `/images/${image.src}-${entry.width}.jpg`,
@@ -50,7 +51,7 @@ export function Picture({ image, sizes, priority = false, className }: PicturePr
 
   return (
     <picture>
-      <source type="image/avif" srcSet={sources.avif} sizes={sizes} />
+      {sources.avif && <source type="image/avif" srcSet={sources.avif} sizes={sizes} />}
       <source type="image/webp" srcSet={sources.webp} sizes={sizes} />
       {/* A plain <img> inside <picture>: next/image needs a server, and this site is a static export. */}
       <img
