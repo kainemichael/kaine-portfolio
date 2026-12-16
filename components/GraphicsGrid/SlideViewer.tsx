@@ -174,7 +174,9 @@ export function SlideViewer({
                 style={{ '--ratio': slide.height / slide.width } as React.CSSProperties}
               >
                 <picture>
-                  <source type="image/avif" srcSet={slide.srcSet.avif} sizes={SIZES} />
+                  {slide.srcSet.avif && (
+                    <source type="image/avif" srcSet={slide.srcSet.avif} sizes={SIZES} />
+                  )}
                   <source type="image/webp" srcSet={slide.srcSet.webp} sizes={SIZES} />
                   <img
                     className={styles.image}
