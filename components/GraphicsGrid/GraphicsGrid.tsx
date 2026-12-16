@@ -66,18 +66,22 @@ export function GraphicsGrid({ entries, categories }: GraphicsGridProps) {
             <li key={`${item.project}-${item.title}`} data-categories={item.category}>
               <figure className={styles.item}>
                 <div className={styles.media}>
-                  <SlideViewer
-                    label={`${item.project} · ${item.title}`}
-                    noun="designs"
-                    slides={toSlides([item.image])}
-                  >
-                    <Picture
-                      image={item.image}
-                      sizes={SIZES}
-                      priority={index < 2}
-                      className={item.fill ? styles.cover : styles.contain}
-                    />
-                  </SlideViewer>
+                  {sourcesFor(item.image) ? (
+                    <SlideViewer
+                      label={`${item.project} · ${item.title}`}
+                      noun="designs"
+                      slides={toSlides([item.image])}
+                    >
+                      <Picture
+                        image={item.image}
+                        sizes={SIZES}
+                        priority={index < 2}
+                        className={item.fill ? styles.cover : styles.contain}
+                      />
+                    </SlideViewer>
+                  ) : (
+                    <Picture image={item.image} sizes={SIZES} className={styles.contain} />
+                  )}
                 </div>
                 <figcaption className={styles.caption}>
                   <span className={styles.title}>{item.title}</span>

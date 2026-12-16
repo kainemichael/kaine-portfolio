@@ -536,6 +536,15 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       2400
     ]
   },
+  "graphics/buyflowers": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
+  },
   "graphics/buyflowers-banners-01": {
     "width": 1500,
     "height": 293,
@@ -878,9 +887,36 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     ],
     "avif": false
   },
+  "graphics/church-posters-01": {
+    "width": 2160,
+    "height": 2700,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
+  },
+  "graphics/church-posters-02": {
+    "width": 2160,
+    "height": 2700,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
+  },
   "graphics/church-posters-03": {
     "width": 2160,
     "height": 2700,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
+  },
+  "graphics/church-posters-04": {
+    "width": 2160,
+    "height": 2970,
     "widths": [
       960,
       1920
@@ -1067,6 +1103,24 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       2400
     ]
   },
+  "graphics/ikorodu-tech-01": {
+    "width": 2160,
+    "height": 2688,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
+  },
+  "graphics/ikorodu-tech-02": {
+    "width": 2160,
+    "height": 2882,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
+  },
   "graphics/kwiek-poster": {
     "width": 1080,
     "height": 1350,
@@ -1087,6 +1141,15 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       1920,
       2400
     ]
+  },
+  "graphics/niola-01": {
+    "width": 2400,
+    "height": 2400,
+    "widths": [
+      960,
+      1920
+    ],
+    "avif": false
   },
   "graphics/rivo-name-check": {
     "width": 1080,

@@ -59,7 +59,8 @@ type Entry = { width: number; height: number; widths: number[]; avif?: false };
 /** Earlier images whose files are still on disk. */
 const manifest: Record<string, Entry> = Object.fromEntries(
   Object.entries(existing as Record<string, Entry>).filter(([key, entry]) =>
-    existsSync(join(outputDir, `${key}-${entry.width}.jpg`)),
+    // Check the largest width written, not the source width: lean exports stop at 1920.
+    existsSync(join(outputDir, `${key}-${Math.max(...entry.widths)}.jpg`)),
   ),
 );
 
