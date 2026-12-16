@@ -386,13 +386,13 @@ export type GraphicGridEntry =
 const c = (study: GraphicCaseStudy): GraphicGridEntry => ({ kind: 'case', study });
 const i = (item: GraphicItem): GraphicGridEntry => ({ kind: 'item', item });
 
-/** The grid, in order: case studies spaced out among the single pieces. */
+/** The grid, in order: the three case studies first, then the single pieces. */
 export const graphicGrid: GraphicGridEntry[] = [
+  c(daves),
+  c(buyflowers),
   c(gamestate),
   i(items.dominion),
-  c(daves),
   i(items.niola),
-  c(buyflowers),
   i(items.outpouring),
   i(items.speakers),
   i(items.timyshots),
