@@ -777,16 +777,15 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     ]
   },
   "graphics/niola-01": {
-    "width": 4096,
-    "height": 4096,
+    "width": 2400,
+    "height": 2400,
     "widths": [
       640,
       960,
+      1200,
       1280,
       1920,
-      2048,
-      2400,
-      4096
+      2400
     ]
   },
   "graphics/timyshots": {
@@ -802,16 +801,15 @@ export const imageManifest: Record<string, { width: number; height: number; widt
     ]
   },
   "graphics/timyshots-01": {
-    "width": 3334,
-    "height": 4168,
+    "width": 2400,
+    "height": 3000,
     "widths": [
       640,
       960,
+      1200,
       1280,
-      1667,
       1920,
-      2400,
-      3334
+      2400
     ]
   },
   "graphics/zybra": {
