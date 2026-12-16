@@ -378,6 +378,69 @@ const items = {
       'Zybra banner: join trusted savings circles, beside a phone showing the app.',
     ),
   },
+  kwiek: {
+    project: 'kwiek (concept)',
+    title: 'Grocery delivery poster',
+    category: 'Campaigns',
+    image: img(
+      'kwiek-poster',
+      'kwiek poster on blue: "Island essentials, delivered quick." above a red basket of Maltese groceries, with a QR code footer.',
+    ),
+  },
+  rivoNameCheck: {
+    project: 'Rivo',
+    title: 'Name check ad',
+    category: 'Social',
+    image: img(
+      'rivo-name-check',
+      'Rivo ad on green: a laughing woman under the headline "Every payee name is checked before your money moves."',
+    ),
+  },
+  rivoRightPerson: {
+    project: 'Rivo',
+    title: 'Pay the right person ad',
+    category: 'Social',
+    image: img(
+      'rivo-right-person',
+      'Rivo ad on mint: "Pay the right person. Every time." with hands holding a phone and name-check chips on orbit lines.',
+    ),
+  },
+  habba1: {
+    project: 'Ħabba (concept)',
+    title: 'Small grains, big harvest',
+    category: 'Campaigns',
+    image: img(
+      'habba-01',
+      'Isometric illustration of coin stacks growing in a limestone planter, under "Small grains, Big harvest".',
+    ),
+  },
+  habba2: {
+    project: 'Ħabba (concept)',
+    title: 'Your first step into the markets',
+    category: 'Campaigns',
+    image: img(
+      'habba-02',
+      'Isometric blue stairs with stacks of coloured cards on each step, under "Your first step into the markets."',
+    ),
+  },
+  habba3: {
+    project: 'Ħabba (concept)',
+    title: 'Merry Christmas',
+    category: 'Campaigns',
+    image: img(
+      'habba-03',
+      'Isometric gift boxes and a coin stack on orange, under "Merry Christmas" and "Celebrate and don’t liquidate".',
+    ),
+  },
+  habba4: {
+    project: 'Ħabba (concept)',
+    title: 'Lock it and watch it grow',
+    category: 'Campaigns',
+    image: img(
+      'habba-04',
+      'Isometric gold safe with a sprout growing from coins on top, in front of a coral sun on navy.',
+    ),
+  },
 } satisfies Record<string, GraphicItem>;
 
 export type GraphicGridEntry =
@@ -391,8 +454,15 @@ export const graphicGrid: GraphicGridEntry[] = [
   c(daves),
   c(buyflowers),
   c(gamestate),
+  i(items.habba1),
+  i(items.kwiek),
+  i(items.rivoNameCheck),
+  i(items.habba2),
   i(items.dominion),
+  i(items.rivoRightPerson),
+  i(items.habba3),
   i(items.niola),
+  i(items.habba4),
   i(items.outpouring),
   i(items.speakers),
   i(items.timyshots),
