@@ -138,7 +138,6 @@
   /* As tall as the screen allows, unless that would make it wider than 90vw or 1200px. */
   width: auto;
   height: min(100dvh - 160px, 90vw * var(--ratio), 1200px * var(--ratio));
-  border-radius: var(--radius-lg);
   box-shadow: 0 8px 32px rgb(0 0 0 / 0.12);
 }
 
@@ -160,7 +159,6 @@
 
   .image {
     height: min(100dvh - 140px, 90vw * var(--ratio));
-    border-radius: var(--radius-md);
   }
 
   .count {

@@ -19,8 +19,12 @@ type SlideViewerProps = {
   slides: Slide[];
   /** What to call them on the cover badge, e.g. "slides", "pages", "designs". */
   noun: string;
-  /** The cover the visitor clicks. */
+  /** The slide to open on, e.g. the one that was clicked in a gallery. */
+  start?: number;
+  /** What the visitor clicks. */
   children: ReactNode;
+  /** Show the "6 slides" badge on the cover. Off for a gallery of the slides themselves. */
+  badge?: boolean;
 };
 
 const SIZES = '(max-width: 767px) 90vw, 820px';
@@ -30,7 +34,14 @@ const SIZES = '(max-width: 767px) 90vw, 820px';
  * The slides load only when the viewer opens. Arrow keys and swipes move between them,
  * Escape or a click outside closes it.
  */
-export function SlideViewer({ label, slides, noun, children }: SlideViewerProps) {
+export function SlideViewer({
+  label,
+  slides,
+  noun,
+  start = 0,
+  children,
+  badge = true,
+}: SlideViewerProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const trackRef = useRef<HTMLOListElement>(null);
   const [open, setOpen] = useState(false);
@@ -38,7 +49,7 @@ export function SlideViewer({ label, slides, noun, children }: SlideViewerProps)
   const single = slides.length === 1;
 
   const show = () => {
-    setIndex(0);
+    setIndex(start);
     setOpen(true);
     dialogRef.current?.showModal();
   };
@@ -60,7 +71,7 @@ export function SlideViewer({ label, slides, noun, children }: SlideViewerProps)
   useEffect(() => {
     const track = trackRef.current;
     if (!open || !track) return;
-    (track.children[0] as HTMLElement | undefined)?.scrollIntoView({
+    (track.children[start] as HTMLElement | undefined)?.scrollIntoView({
       inline: 'center',
       block: 'nearest',
     });
@@ -87,7 +98,7 @@ export function SlideViewer({ label, slides, noun, children }: SlideViewerProps)
       window.clearTimeout(timer);
       track.removeEventListener('scroll', onScroll);
     };
-  }, [open]);
+  }, [open, start]);
 
   const onKeyDown = (event: React.KeyboardEvent) => {
     if (event.key === 'ArrowRight') {
@@ -107,11 +118,13 @@ export function SlideViewer({ label, slides, noun, children }: SlideViewerProps)
         onClick={show}
         aria-haspopup="dialog"
         aria-label={
-          single ? `${label}: view full size` : `${label}: view all ${slides.length} ${noun}`
+          single || !badge
+            ? `${label}: view full size`
+            : `${label}: view all ${slides.length} ${noun}`
         }
       >
         {children}
-        {!single && (
+        {badge && !single && (
           <span className={styles.count} aria-hidden="true">
             {slides.length} {noun}
           </span>

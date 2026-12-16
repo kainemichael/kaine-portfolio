@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Button } from '@/components/Button';
 import { GraphicsGrid } from '@/components/GraphicsGrid';
 import { ThemeToggle } from '@/components/ThemeToggle';
-import { graphicCategories, graphicItems, graphicsPage } from '@/content/graphics';
+import { graphicCategories, graphicGrid, graphicsPage } from '@/content/graphics';
 import { site } from '@/content/site';
 import styles from './page.module.css';
 
@@ -30,7 +30,7 @@ export default function GraphicsPage() {
           <ThemeToggle />
         </div>
       </header>
-      <GraphicsGrid items={graphicItems} categories={graphicCategories} />
+      <GraphicsGrid entries={graphicGrid} categories={graphicCategories} />
     </>
   );
 }

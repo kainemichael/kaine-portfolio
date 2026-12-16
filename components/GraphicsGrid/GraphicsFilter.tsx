@@ -9,7 +9,7 @@ type Filter = 'All' | GraphicCategory;
 
 type GraphicsFilterProps = {
   categories: GraphicCategory[];
-  /** The grid whose items this filter shows and hides (by their data-category). */
+  /** The grid whose items this filter shows and hides (by their data-categories). */
   gridId: string;
 };
 
@@ -19,8 +19,9 @@ export function GraphicsFilter({ categories, gridId }: GraphicsFilterProps) {
 
   useEffect(() => {
     const grid = document.getElementById(gridId);
-    grid?.querySelectorAll<HTMLElement>('[data-category]').forEach((item) => {
-      item.hidden = active !== 'All' && item.dataset.category !== active;
+    grid?.querySelectorAll<HTMLElement>('[data-categories]').forEach((item) => {
+      const itemCategories = item.dataset.categories?.split(' ') ?? [];
+      item.hidden = active !== 'All' && !itemCategories.includes(active);
     });
   }, [active, gridId]);
 

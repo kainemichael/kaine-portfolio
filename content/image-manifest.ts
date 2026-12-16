@@ -536,6 +536,403 @@ export const imageManifest: Record<string, { width: number; height: number; widt
       2400
     ]
   },
+  "graphics/buyflowers": {
+    "width": 2400,
+    "height": 2000,
+    "widths": [
+      640,
+      960,
+      1200,
+      1280,
+      1920,
+      2400
+    ]
+  },
+  "graphics/buyflowers-banners-01": {
+    "width": 1500,
+    "height": 293,
+    "widths": [
+      640,
+      750,
+      960,
+      1280,
+      1500
+    ]
+  },
+  "graphics/buyflowers-banners-02": {
+    "width": 1500,
+    "height": 241,
+    "widths": [
+      640,
+      750,
+      960,
+      1280,
+      1500
+    ]
+  },
+  "graphics/buyflowers-banners-03": {
+    "width": 1500,
+    "height": 293,
+    "widths": [
+      640,
+      750,
+      960,
+      1280,
+      1500
+    ]
+  },
+  "graphics/buyflowers-cheat-sheet-01": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-cheat-sheet-02": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-cheat-sheet-03": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-cheat-sheet-04": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-cheat-sheet-05": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-cheat-sheet-06": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-discount-01": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-discount-02": {
+    "width": 1080,
+    "height": 1920,
+    "widths": [
+      540,
+      640,
+      960,
+      1080
+    ]
+  },
+  "graphics/buyflowers-easter-01": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-01": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-02": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-03": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-04": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-05": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-06": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-gift-pairings-07": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-iwd-01": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-signup-offer-01": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-signup-offer-02": {
+    "width": 1080,
+    "height": 1600,
+    "widths": [
+      540,
+      640,
+      960,
+      1080
+    ]
+  },
+  "graphics/buyflowers-signup-offer-03": {
+    "width": 1080,
+    "height": 1920,
+    "widths": [
+      540,
+      640,
+      960,
+      1080
+    ]
+  },
+  "graphics/buyflowers-signup-offer-04": {
+    "width": 820,
+    "height": 1024,
+    "widths": [
+      410,
+      640,
+      820
+    ]
+  },
+  "graphics/buyflowers-trivia-01": {
+    "width": 1080,
+    "height": 1920,
+    "widths": [
+      540,
+      640,
+      960,
+      1080
+    ]
+  },
+  "graphics/buyflowers-wrapped-01": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-02": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-03": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-04": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-05": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-06": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-07": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-08": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-09": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-10": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-11": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-12": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-13": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-14": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
+  "graphics/buyflowers-wrapped-15": {
+    "width": 1200,
+    "height": 1553,
+    "widths": [
+      600,
+      640,
+      960,
+      1200
+    ]
+  },
   "graphics/church-posters": {
     "width": 2400,
     "height": 2000,

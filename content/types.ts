@@ -106,21 +106,48 @@ export type SideProject = {
 /** Kinds of graphic design work, used as the filters on the graphics page. */
 export type GraphicCategory = 'Brand' | 'Campaigns' | 'Packaging' | 'Social' | 'Motion';
 
-/** One piece on the graphics page (graphics.kainee.pro). */
-export type GraphicItem = {
-  /** Project name, e.g. "daves". */
+/** One image (or looping video) in a graphic design case study. */
+export type GraphicPiece = {
+  image: ImageRef;
+  /** A looping, muted video (path under /public), shown in place of the still. */
+  video?: string;
+};
+
+/** A group of pieces on a case study page, e.g. "Packaging" or "2025 Wrapped". */
+export type GraphicSection = {
+  title: string;
+  /** One or two sentences on what it is and what it was for. */
+  note?: string;
+  /** How many across on desktop. Square-ish boards suit 2, carousel slides 3 or 4. */
+  columns: 2 | 3 | 4;
+  pieces: GraphicPiece[];
+};
+
+/** A graphic design project with its own page, e.g. graphics.kainee.pro/gamestate. */
+export type GraphicCaseStudy = {
+  slug: string;
   project: string;
-  /** What the piece is, e.g. "Billboard". */
+  /** One line under the title. */
+  tagline: string;
+  summary: string;
+  /** e.g. "Fictional brief, 2026" or "BuyFlowers Nigeria, 2025". */
+  context: string;
+  categories: GraphicCategory[];
+  /** The 6:5 card on the grid. */
+  cover: ImageRef;
+  /** Optional link out, e.g. a fuller case study on the main site. */
+  link?: { label: string; href: string };
+  sections: GraphicSection[];
+};
+
+/** A single piece on the graphics grid (graphics.kainee.pro), with no page of its own. */
+export type GraphicItem = {
+  /** Project or client, e.g. "Emmanuel Baptist Chapel". */
+  project: string;
+  /** What the piece is, e.g. "Dominion poster". */
   title: string;
   category: GraphicCategory;
-  /** A 6:5 still. For a video it is also the poster shown before it plays. */
+  /** Any shape: it sits whole on a 6:5 tile, unless `fill` crops it to fill the tile. */
   image: ImageRef;
-  /** A looping, muted video (path under /public), played in place of the still. */
-  video?: string;
-  /**
-   * The full set behind the cover: carousel slides, campaign sizes or template pages.
-   * The card opens into a viewer showing them at their own size and shape. A single image
-   * opens full size, for pieces shown on a board in the grid.
-   */
-  slides?: { noun: 'slides' | 'pages' | 'designs' | 'banners' | 'posters'; images: ImageRef[] };
+  fill?: boolean;
 };

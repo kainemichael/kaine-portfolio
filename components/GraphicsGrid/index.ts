@@ -1,1 +1,2 @@
-export { GraphicsGrid } from './GraphicsGrid';
+export { GraphicsGrid, toSlides } from './GraphicsGrid';
+export { SlideViewer } from './SlideViewer';

@@ -14,7 +14,7 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-24);
+  gap: var(--space-40) var(--space-24);
 }
 
 .grid > [hidden] {
@@ -27,19 +27,39 @@
   gap: var(--space-12);
 }
 
+/* Square corners: the work is shown as it was made. */
 .media {
   overflow: hidden;
   aspect-ratio: 6 / 5;
-  border-radius: var(--radius-2xl);
   background: var(--bg-subtle);
 }
 
-.image,
+.cover,
 .media [data-placeholder] {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+/* A poster or post sits whole on the tile. */
+.contain {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 6%;
+  object-fit: contain;
+  transition: transform 400ms ease;
+}
+
+a.item:hover .cover {
+  transform: scale(1.02);
+}
+
+a.item:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 4px;
 }
 
 .caption {
@@ -48,17 +68,34 @@
   align-items: baseline;
   justify-content: space-between;
   gap: var(--space-4) var(--space-12);
-  padding: 0 var(--space-4);
 }
 
 .title {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-6);
   font: var(--type-label);
   color: var(--text-primary);
+}
+
+.arrow {
+  transition: transform 200ms ease;
+}
+
+a.item:hover .arrow {
+  transform: translateX(3px);
 }
 
 .meta {
   font: var(--type-mono);
   color: var(--text-tertiary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.item:hover .cover,
+  a.item:hover .arrow {
+    transform: none;
+  }
 }
 
 @media (max-width: 767px) {
@@ -69,10 +106,6 @@
 
   .grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-20);
-  }
-
-  .media {
-    border-radius: var(--radius-xl);
+    gap: var(--space-32);
   }
 }
